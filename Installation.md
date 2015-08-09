@@ -10,6 +10,11 @@ If you're on Mac OS X and wanna use Homebrew, use the custom tap:
 You can install Roswell via AUR:
 
     $ yaourt -S roswell
+## Windows users
+
+You can download Roswell's newest build from appveyor's artifacts
+
+  https://ci.appveyor.com/project/snmsts/roswell
 
 ## others can build from source
 

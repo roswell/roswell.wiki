@@ -16,7 +16,7 @@ You can download Roswell's newest build from appveyor's artifacts
 
   https://ci.appveyor.com/project/snmsts/roswell
 
-## others can build from source
+## Building from Source
 
     $ git clone -b release https://github.com/snmsts/roswell.git
     $ cd roswell
@@ -24,3 +24,5 @@ You can download Roswell's newest build from appveyor's artifacts
     $ ./configure
     $ make
     $ sudo make install
+
+The installation directory is configurable by specifying `--prefix` option to `./configure`. The default location is `/usr/local`.

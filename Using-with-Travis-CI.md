@@ -145,11 +145,14 @@ env:
     - LISP=ccl-bin
 
 install:
-  - curl -L https://raw.githubusercontent.com/snmsts/roswell/release/scripts/install-for-ci.sh | sh
+  - if ! $(which ros >/dev/null); then
+      curl -L https://raw.githubusercontent.com/snmsts/roswell/release/scripts/install-for-ci.sh | sh;
+    fi
 
 cache:
   directories:
     - $HOME/.roswell
+    - $HOME/.config/common-lisp
 
 script:
   - ros -s prove -e '(or (prove:run :quri-test) (uiop:quit -1))'

@@ -107,7 +107,7 @@ script:
 
 If `sudo: false`, Travis CI uses its new [container-based infrastructure](http://docs.travis-ci.com/user/workers/container-based-infrastructure/). We can expect faster startup unlike the older one with it.
 
-Note that Roswell still requires `sudo` if `$LISP` is `clisp` or `abcl` because they need `default-jre` and `clisp` to be installed via APT. This .travis.yml works only for testing with other implementations.
+Note that Roswell still requires `sudo` if `$LISP` is one of `clisp`, `abcl`, `alisp` or `cmucl` because they need `default-jre`, `clisp` and `libc-i386` to be installed via APT. This .travis.yml works only for testing with other implementations.
 
 ```yaml
 language: common-lisp
@@ -126,6 +126,15 @@ install:
 
 script:
   - ros -s prove -e '(or (prove:run :quri-test) (uiop:quit -1))'
+```
+
+As `libc-i386` can also be installed with `addons.apt` directive, `sudo` is avoidable for CMUCL and Allegro CL by adding it.
+
+```yaml
+addons:
+  apt:
+    packages:
+      - libc6-i386
 ```
 
 Directory caching is available on the newer infrastructure by listing directories in `cache.directories` directive.

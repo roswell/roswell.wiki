@@ -1,6 +1,6 @@
 [Travis CI](https://travis-ci.org/) is the most prevalent cloud CI service. Though it has no Common Lisp support officially, by using [Roswell](https://github.com/snmsts/roswell), you can test your Common Lisp product with a few efforts.
 
-WARNING: This document is based on Roswell v0.0.3.42 (not released yet) or above.
+WARNING: This document is based on Roswell v0.0.3.44 (not released yet) or above.
 
 ## Enabling Travis CI
 

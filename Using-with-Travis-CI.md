@@ -155,9 +155,7 @@ env:
     - LISP=ccl-bin
 
 install:
-  - if ! $(which ros >/dev/null); then
-      curl -L https://raw.githubusercontent.com/snmsts/roswell/release/scripts/install-for-ci.sh | sh;
-    fi
+  - curl -L https://raw.githubusercontent.com/snmsts/roswell/release/scripts/install-for-ci.sh | sh
 
 cache:
   directories:

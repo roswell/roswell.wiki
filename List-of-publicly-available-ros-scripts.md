@@ -1,7 +1,7 @@
 
-Here're libraries bundling Roswell scripts. The list is not comprehensive, please contribute more!
+Here're libraries bundling Roswell scripts. The list is not comprehensive, contribute your script!
 
-libraries can be installed by `ros install [script-name]`, e.g. `ros install crackup` (am I correct?)
+These commands can be installed by `ros install [script-name]`, e.g. `ros install crackup` (am I correct?)
 
 * Clack's [clackup](https://github.com/fukamachi/clack/blob/master/roswell/clackup.ros)
 * Qlot's [qlot](https://github.com/fukamachi/qlot/blob/master/roswell/qlot.ros)

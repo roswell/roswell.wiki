@@ -1,4 +1,4 @@
-## Q. Where to put my local project?
+## Q. Where should I put my local projects?
 
 Roswell adds `~/.roswell/local-projects/` to ASDF source registry (From version 0.0.3.34).
 

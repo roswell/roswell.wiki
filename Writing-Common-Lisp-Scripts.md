@@ -154,10 +154,3 @@ Don't forget to add `~/.roswell/bin` to `$PATH` to use those scripts:
 $ echo "export PATH=\"\$HOME/.roswell/bin:\$PATH\"" >> ~/.zshrc
 ```
 
-## Real examples
-
-Here're libraries bundling Roswell scripts.
-
-* Clack's [clackup](https://github.com/fukamachi/clack/blob/master/roswell/clackup.ros)
-* Qlot's [qlot](https://github.com/fukamachi/qlot/blob/master/roswell/qlot.ros)
-* prove's [run-prove](https://github.com/fukamachi/prove/blob/master/roswell/run-prove.ros)

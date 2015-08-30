@@ -7,5 +7,5 @@ libraries can be installed by `ros install [script-name]`, e.g. `ros install cra
 * Qlot's [qlot](https://github.com/fukamachi/qlot/blob/master/roswell/qlot.ros)
 * prove's [run-prove](https://github.com/fukamachi/prove/blob/master/roswell/run-prove.ros)
 * [UFO](https://github.com/ta2gch/UFO/blob/master/roswell/ufo.ros)
-* qps  by `ros install [quicklisp-project-submission](https://github.com/guicho271828/quicklisp-project-submission)`
+* qps  by `ros install` [quicklisp-project-submission](https://github.com/guicho271828/quicklisp-project-submission)
 

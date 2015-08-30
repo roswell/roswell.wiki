@@ -1,5 +1,5 @@
 
-Here're libraries bundling Roswell scripts.
+Here're libraries bundling Roswell scripts. The list is not comprehensive, please contribute more!
 
 libraries can be installed by `ros install [script-name]`, e.g. `ros install crackup` (am I correct?)
 

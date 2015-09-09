@@ -9,5 +9,5 @@ These commands can be installed by `ros install package-name`, e.g. `ros install
 * ufo by [UFO](https://github.com/ta2gch/UFO/blob/master/roswell/ufo.ros)
 * qps  by `ros install` [quicklisp-project-submission](https://github.com/guicho271828/quicklisp-project-submission)
 * make-project in https://github.com/fukamachi/cl-project
-* 
+* lake in https://github.com/takagi/lake
 

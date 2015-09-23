@@ -35,7 +35,7 @@ to load with `.sbclrc`
 
 Tips: `ros emacs` launches emacs with slime setup.
 
-## Q. How to extend the dynamic space size? (sbcl-specific)
+### How to extend the dynamic space size? (sbcl-specific)
 
 With dynamic-space-size
 

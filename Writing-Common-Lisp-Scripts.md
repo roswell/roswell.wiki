@@ -1,6 +1,6 @@
-"Roswell Script" is implementation-independent Common Lisp scripting program which uses [Roswell](https://github.com/snmsts/roswell). Although Roswell itself is a unified interface to Common Lisp implementations, it also encourages writing scripts with it.
+A "Roswell script" is a implementation-independent Common Lisp scripting program which uses [Roswell](https://github.com/snmsts/roswell) as a launcher. Although Roswell itself is a unified interface to Common Lisp implementations, it also encourages writing scripts with it.
 
-To start writing it, run `ros init` in your terminal:
+To start, run `ros init` in your terminal:
 
 ```
 $ ros init
@@ -10,9 +10,11 @@ $ ros init fact
 Successfully generated: fact.ros
 ```
 
+<!--
 It adds a file extension `.ros`.
 
 Perhaps it's hardly understandable if you have been using only Unix OSes for years like me. Actually, it works well even without `.ros` on Unix, so renaming it to the name which doesn't have `.ros` is a usual manner if the script doesn't have to run on Windows. However, it helps Roswell to differentiate it from shell scripts, and Roswell provides some additional features for it like [Making Executables](#making-executables).
+-->
 
 The content of the file looks like this:
 
@@ -60,8 +62,7 @@ Though it falls through CL debugger if there's no arguments or non-integer value
 ## Speeding Up
 
 Hey! It's a script. And Common Lisp is pretty fast programming language like C, right?
-
-Well, unfortunately, when scripting in Common Lisp, you have to face its startup time.
+Unfortunately, when scripting in Common Lisp, you have to face its startup time.
 
 ```
 $ time fact.ros 10
@@ -70,16 +71,15 @@ fact.ros 10  0.74s user 0.21s system 95% cpu 0.994 total
 ```
 
 This very simple program took 0.74s to print the answer. Considering that all Common Lispers can easily compute the factorial of 10 in less than 1 sec, it runs unbearably slow to help us anyway.
-
-One easy solution is skipping loading Quicklisp, as it doesn't require it.
-
+One easy solution is to skip loading Quicklisp, as it's not necessary for this program.
 Replace `-Q` flag by `+Q` in the `ros` command:
 
-```common-lisp
+```diff
 #!/bin/sh
 #|-*- mode:lisp -*-|#
 #|
-exec ros +Q -- $0 "$@"
+-exec ros -Q -- $0 "$@"
++exec ros +Q -- $0 "$@"
 |#
 
 ...
@@ -87,10 +87,11 @@ exec ros +Q -- $0 "$@"
 
 Retry `time` command to see how it worked:
 
-```
+```diff
 $ time fact.ros 10
 Factorial 10 = 3628800
-fact.ros 10  0.57s user 0.19s system 97% cpu 0.780 total
+-fact.ros 10  0.74s user 0.21s system 95% cpu 0.994 total
++fact.ros 10  0.57s user 0.19s system 97% cpu 0.780 total
 ```
 
 It's a little bit better.
@@ -113,44 +114,38 @@ An executable version is generated at `fact`. If your script doesn't have a file
 
 Try `time` for the executable:
 
-```
+```diff
 $ time fact 10
 Factorial 10 = 3628800
-fact 10  0.00s user 0.02s system 96% cpu 0.024 total
+-fact.ros 10  0.57s user 0.19s system 97% cpu 0.780 total
++fact 10  0.00s user 0.02s system 96% cpu 0.024 total
 ```
 
 Well, is it fast enough now? :)
 
 ## Distributing Scripts via Quicklisp
 
-When you write a script which would make other people happy, think about distributing it.
+When you write a script which would make other people happy, let's think about sharing it.
+The easiest way to achieve this is to just send the `.ros` file to the others.
+However, it is impractical when your script is more like a "library" which is too big to be put into a single file and better be separated in multiple files.
 
-The easiest way to do it is, just sending the `.ros` file to others. But, it's hard if your script is more like a "library", so too big to put all stuff into a single file.
-
-Or, if you're a library author, you may think of providing a command-line interface to it.
-
-`ros install` would be a solution for it. It's known as a command for installing Common Lisp implementation, however,it is also a command for installing Common Lisp libraries.
+If you're the author of the library, then consider adding the ros file to the repository and automatically providing a roswell-installable command-line interface to it.
+The `ros` files should be located in `roswell/` subdirectory in the repository.
+Once added, `ros install` recognizes the ros scripts in the repository.
+When `ros install <library name>` is invoked, it downloads the specified library from Quicklisp
+and then copies the script files to `~/.roswell/bin` and gives them an executable flag. As long as the PATH to `~/.roswell/bin` is resolved, those scripts are available from the command line.
 
 ```
 $ ros install <library name>
 ```
 
-It downloads the specified library from Quicklisp, and it installs bundled Roswell scripts if there's any.
-
 For instance, try `ros install clack`:
 
 ```
+$ echo "export PATH=\"\$HOME/.roswell/bin:\$PATH\"" >> ~/.zshrc   ### do not forget this!
 $ ros install clack
 found system clack.
 Attempting install scripts...
 /Users/nitro_idiot/.roswell/bin/clackup
+$ clackup                                                         ### launch the web server!
 ```
-
-It copies script files which located the `roswell/` directory of the library into `~/.roswell/bin` and gives an executable flag to them.
-
-Don't forget to add `~/.roswell/bin` to `$PATH` to use those scripts:
-
-```
-$ echo "export PATH=\"\$HOME/.roswell/bin:\$PATH\"" >> ~/.zshrc
-```
-

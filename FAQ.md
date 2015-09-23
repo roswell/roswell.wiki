@@ -13,3 +13,32 @@ Create a symlink from  `~/.roswell/local-projects/` to whatever your favorite di
 ## Q. How to customize the system-wide installation dir?
 
 See [[Installation#Building-from-Source]].
+
+## How to Setup Slime with Roswell?
+
+```
+ros -Q -e '(ql:quickload :quicklisp-slime-helper)' -q
+```
+
+Add the following lines to init.el
+
+```lisp
+(load (expand-file-name "~/.roswell/impls/ALL/ALL/quicklisp/slime-helper.el"))
+(setq inferior-lisp-program "ros -L sbcl -Q run")
+```
+
+to load with `.sbclrc`
+
+```lisp
+(setq inferior-lisp-program "ros -L sbcl -Q -l ~/.sbclrc run")
+```
+
+## Q. How to extend the dynamic space size? (sbcl-specific)
+
+With dynamic-space-size
+
+```lisp
+(setq inferior-lisp-program "ros dynamic-space-size=2000 -L sbcl -Q -l ~/.sbclrc run")
+```
+
+`ros emacs` also launches emacs with slime setup.

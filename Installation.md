@@ -18,6 +18,8 @@ You can download Roswell's newest build from appveyor's artifacts
 
 ## Building from Source
 
+Instruction for the system-wide install follows:
+
     $ git clone -b release https://github.com/snmsts/roswell.git
     $ cd roswell
     $ sh bootstrap
@@ -25,4 +27,14 @@ You can download Roswell's newest build from appveyor's artifacts
     $ make
     $ sudo make install
 
-The installation directory is configurable by specifying `--prefix` option to `./configure`. The default location is `/usr/local`.
+*The installation directory is configurable* by specifying `--prefix` option to `./configure`. The default location is `/usr/local`. Actual binary and supporting files are finally installed into `$PREFIX/share/common-lisp/source/roswell/`.
+
+This is useful when considering using roswell as a backend of CI services (e.g. travis): When you specify a directory accessible without root permission, then you can switch to the new [container-based infrastructure](http://docs.travis-ci.com/user/workers/container-based-infrastructure/) for faster startup (of the tests). Example:
+
+    $ git clone -b release https://github.com/snmsts/roswell.git
+    $ cd roswell
+    $ sh bootstrap
+    $ ./configure --prefix ~/.local/
+    $ make && make install
+    $ ~/.local/bin/ros
+

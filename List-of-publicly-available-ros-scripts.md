@@ -12,3 +12,11 @@ These commands can be installed by `ros install package-name`, e.g. `ros install
 * eazy-project by `ros install` [eazy-project](https://github.com/guicho271828/eazy-project)
 * lake in https://github.com/takagi/lake
 
+Below are just ideas .... let's bombard the other repos by adding roswell scripts!!!
+
+* fiveam and more testing libraries
+* codex, sb-texinfo and other doc-generation libraries
+* game programs
+* irc bots
+* in-memory database using cl-fuse
+* clever/hilarious ideas are welcome!

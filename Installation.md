@@ -42,6 +42,6 @@ This is useful when considering using roswell as a backend of CI services (e.g. 
     $ cd roswell
     $ sh bootstrap
     $ ./configure --prefix ~/.local/
-    $ make && make install
+    $ make && make install              ### in this case, no sudo is requied!
     $ ~/.local/bin/ros
 

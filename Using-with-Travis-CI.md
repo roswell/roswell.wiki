@@ -1,18 +1,14 @@
-[Travis CI](https://travis-ci.org/) is the most prevalent cloud CI service. Though it has no Common Lisp support officially, by using [Roswell](https://github.com/snmsts/roswell), you can test your Common Lisp product with a few efforts.
+[Travis CI](https://travis-ci.org/) is currently known as the most prevalent cloud CI service. Although it does not have an official support for Common Lisp, [Roswell](https://github.com/snmsts/roswell) almost eliminates the otherwise huge amount of effort for testing you Common Lisp product.
 
-WARNING: This document is based on Roswell v0.0.3.44 or above.
+Disclaimer: This document is based on Roswell v0.0.3.44 or above, so the content might change in the near future. Check the time stamp of this article and if it seems obsoleted --- contact us (or make it up to date yourself!!!).
 
 ## Enabling Travis CI
 
-To use Travis CI, you must sign up and enable testing for your repository at [your profile page](https://travis-ci.org/profile).
+Sign up to Travis CI and enable the testing for your repository at [your profile page](https://travis-ci.org/profile).
 
 ## Add .travis.yml
 
-Travis CI build process can be customized with a file `.travis.yml`, which is located at the project root.
-
-- [Customizing the Build - Travis CI](http://docs.travis-ci.com/user/customizing-the-build/)
-
-This is the simplest `.travis.yml` example which tests with the latest binary SBCL.
+Travis CI's build process can be customized with a file named `.travis.yml`, which Travis assumes to be located at the project root. (cf. [Customizing the Build - Travis CI](http://docs.travis-ci.com/user/customizing-the-build/)) Below is a simple `.travis.yml` example which runs the unit test for [quri](https://github.com/fukamachi/quri), an improved/faster replacement for PURI URI encoder/decoder, with the latest SBCL binary:
 
 ```yaml
 language: common-lisp
@@ -25,11 +21,35 @@ script:
   - ros -s prove -e '(or (prove:run :quri-test) (uiop:quit -1))'
 ```
 
-## Testing with multiple implementations
+## Tests with multiple implementations
 
-If `$LISP` is set, Roswell CI installer sets up the corresponding Lisp implementation. With using `env.matrix` in .travis.yml, Travis creates a new build for each Lisp implementations.
+When `$LISP` is set, Roswell's CI installer sets up the corresponding Lisp implementation. With `env.matrix` in .travis.yml, Travis creates a new build for each Lisp implementations.
 
-```yaml
+```diff
+language: common-lisp
+sudo: required
+
++env:
++  matrix:
++    - LISP=sbcl-bin
++    - LISP=ccl-bin
++    - LISP=abcl
++    - LISP=clisp
++    - LISP=ecl
+
+install:
+  - curl -L https://raw.githubusercontent.com/snmsts/roswell/release/scripts/install-for-ci.sh | sh
+
+script:
+  - ros -s prove -e '(or (prove:run :quri-test) (uiop:quit -1))'
+```
+
+## Ignore the failures on some implementations
+
+Add `matrix.allow_failures` directive. cf. [Rows that are Allowed to Fail - Travis CI](http://docs.travis-ci.com/user/customizing-the-build/#Rows-that-are-Allowed-to-Fail)
+
+
+```diff
 language: common-lisp
 sudo: required
 
@@ -41,32 +61,9 @@ env:
     - LISP=clisp
     - LISP=ecl
 
-install:
-  - curl -L https://raw.githubusercontent.com/snmsts/roswell/release/scripts/install-for-ci.sh | sh
-
-script:
-  - ros -s prove -e '(or (prove:run :quri-test) (uiop:quit -1))'
-```
-
-## Allow failures on some implementations
-
-Add `matrix.allow_failures` directive.
-
-```yaml
-language: common-lisp
-sudo: required
-
-env:
-  matrix:
-    - LISP=sbcl-bin
-    - LISP=ccl-bin
-    - LISP=abcl
-    - LISP=clisp
-    - LISP=ecl
-
-matrix:
-  allow_failures:
-    - env: LISP=clisp
++matrix:
++  allow_failures:
++    - env: LISP=clisp
 
 install:
   - curl -L https://raw.githubusercontent.com/snmsts/roswell/release/scripts/install-for-ci.sh | sh
@@ -74,49 +71,48 @@ install:
 script:
   - ros -s prove -e '(or (prove:run :quri-test) (uiop:quit -1))'
 ```
-
-- [Rows that are Allowed to Fail - Travis CI](http://docs.travis-ci.com/user/customizing-the-build/#Rows-that-are-Allowed-to-Fail)
 
 ## Using the latest version of dependencies
 
-As Roswell CI installer adds `~/lisp` to ASDF source registry, you can use the latest version of dependencies by cloning into there.
+Roswell's CI installer adds `~/lisp` to ASDF source registry. You can use this directory as a place for cloning the latest dependencies.
 
-```yaml
+```diff
 language: common-lisp
 sudo: required
 
 env:
-  global:
-    - PATH=~/.roswell/bin:$PATH
++  global:
++    - PATH=~/.roswell/bin:$PATH
   matrix:
     - LISP=sbcl-bin
     - LISP=ccl-bin
 
 install:
   - curl -L https://raw.githubusercontent.com/snmsts/roswell/release/scripts/install-for-ci.sh | sh
-  - ros install prove
-  # Using the latest fast-http and quri
-  - git clone https://github.com/fukamachi/fast-http ~/lisp/fast-http
-  - git clone https://github.com/fukamachi/quri ~/lisp/quri
++  - ros install prove
++  # Using the latest fast-http and quri
++  - git clone https://github.com/fukamachi/fast-http ~/lisp/fast-http
++  - git clone https://github.com/fukamachi/quri ~/lisp/quri
 
 script:
-  - run-prove dexador-test.asd
++  - run-prove dexador-test.asd
 ```
 
 ## Using a container-based infrastructure and caching directories
 
-If `sudo: false`, Travis CI uses its new [container-based infrastructure](http://docs.travis-ci.com/user/workers/container-based-infrastructure/). We can expect faster startup unlike the older one with it.
+When `sudo` field is set to `false` in the yaml configuration, i.e. `sudo: false`, Travis CI uses its new [container-based infrastructure](http://docs.travis-ci.com/user/workers/container-based-infrastructure/). We can expect faster launch of the tests compared to the case where the old infrastructure is used.
 
-Note that Roswell still requires `sudo` if `$LISP` is one of `clisp`, `abcl`, `alisp` or `cmucl` because they need `openjdk-7-jre`, `clisp` and `libc-i386` to be installed via APT. This .travis.yml works only for testing with other implementations.
+Following `.travis.yml` and container-based infrastructure work only on the implementations listed below.
 
-```yaml
+```diff
 language: common-lisp
-sudo: false
+-sudo: required
++sudo: false
 
 env:
   global:
     - PATH=~/.roswell/bin:$PATH
-    - ROSWELL_INSTALL_DIR=$HOME/.roswell
++    - ROSWELL_INSTALL_DIR=$HOME/.roswell
   matrix:
     - LISP=sbcl-bin
     - LISP=ccl-bin
@@ -128,7 +124,7 @@ script:
   - ros -s prove -e '(or (prove:run :quri-test) (uiop:quit -1))'
 ```
 
-As `libc-i386` and `openjdk-7-jre` can also be installed with `addons.apt` directive, `sudo` is avoidable for ABCL, CMUCL and Allegro CL by adding it.
+This is because `clisp`, `abcl`, `alisp` or `cmucl` requies `openjdk-7-jre`, `clisp` and `libc-i386` to be installed via APT, respectively. However, `libc-i386` and `openjdk-7-jre` can also be installed via `addons.apt` directive and you are still able to use the latest infrastructure for ABCL, CMUCL and Allegro CL.
 
 ```yaml
 addons:
@@ -138,11 +134,11 @@ addons:
       - openjdk-7-jre
 ```
 
-Directory caching is available on the newer infrastructure by listing directories in `cache.directories` directive.
+## Directory caching
 
-- [Caching Dependencies and Directories - Travis CI](http://docs.travis-ci.com/user/caching/)
+Directory caching is available on the newer infrastructure by listing the directories in `cache.directories` directive. cf. [Caching Dependencies and Directories - Travis CI](http://docs.travis-ci.com/user/caching/)
 
-```yaml
+```diff
 language: common-lisp
 sudo: false
 
@@ -157,10 +153,10 @@ env:
 install:
   - curl -L https://raw.githubusercontent.com/snmsts/roswell/release/scripts/install-for-ci.sh | sh
 
-cache:
-  directories:
-    - $HOME/.roswell
-    - $HOME/.config/common-lisp
++cache:
++  directories:
++    - $HOME/.roswell
++    - $HOME/.config/common-lisp
 
 script:
   - ros -s prove -e '(or (prove:run :quri-test) (uiop:quit -1))'
@@ -168,15 +164,15 @@ script:
 
 ## Using Roswell script (run-prove)
 
-Some libraries provide their Roswell scripts, like [prove](https://github.com/fukamachi/prove)'s `run-prove` command, which can be installed via `ros install`. To use those commands, ensure `~/.roswell/bin` is in `$PATH`.
+Some libraries provide their Roswell scripts, like [prove](https://github.com/fukamachi/prove)'s `run-prove` command. Install these commands via e.g. `ros install prove`. Make sure `~/.roswell/bin` is already in the `$PATH`.
 
-```yaml
+```diff
 language: common-lisp
 sudo: required
 
 env:
   global:
-    - PATH=~/.roswell/bin:$PATH
+    - PATH=~/.roswell/bin:$PATH       # !!! IMPORTANT !!!
   matrix:
     - LISP=sbcl-bin
     - LISP=ccl-bin
@@ -190,19 +186,18 @@ matrix:
 
 install:
   - curl -L https://raw.githubusercontent.com/snmsts/roswell/release/scripts/install-for-ci.sh | sh
-  - ros install prove
++  - ros install prove
 
 script:
-  - run-prove quri-test.asd
++  - run-prove quri-test.asd
 ```
 
-## Measuring code coverage with Coveralls
+## Measuring the code coverage with Coveralls
 
-[Coveralls](https://coveralls.io) is another web service to record code coverage.
+[Coveralls](https://coveralls.io) is another web service to record the code coverage.
+[cl-coveralls](https://github.com/fukamachi/cl-coveralls) is a library for measuring code coverage and posting to Coveralls. Note that it runs only when `$COVERALLS` is set to true.
 
-[cl-coveralls](https://github.com/fukamachi/cl-coveralls) is a library for measuring code coverage and posting to Coveralls. Note that it runs only if `$COVERALLS` is true.
-
-```yaml
+```diff
 language: common-lisp
 sudo: required
 
@@ -210,7 +205,7 @@ env:
   global:
     - PATH=~/.roswell/bin:$PATH
   matrix:
-    - LISP=sbcl-bin COVERALLS=true
++    - LISP=sbcl-bin COVERALLS=true
     - LISP=ccl-bin
     - LISP=abcl
     - LISP=clisp
@@ -224,22 +219,22 @@ install:
   - curl -L https://raw.githubusercontent.com/snmsts/roswell/release/scripts/install-for-ci.sh | sh
 
 script:
-  - ros -s prove -s cl-coveralls
-        -e '(or (coveralls:with-coveralls (:exclude (list "t"))
-                  (prove:run :quri-test))
-                (uiop:quit -1))'
++  - ros -s prove -s cl-coveralls
++        -e '(or (coveralls:with-coveralls (:exclude (list "t"))
++                  (prove:run :quri-test))
++                (uiop:quit -1))'
 ```
 
 `run-prove` command has a special support for it:
 
-```yaml
+```diff
 language: common-lisp
 sudo: required
 
 env:
   global:
     - PATH=~/.roswell/bin:$PATH
-    - COVERAGE_EXCLUDE=t/
++    - COVERAGE_EXCLUDE=t/
   matrix:
     - LISP=sbcl-bin COVERALLS=true
     - LISP=ccl-bin
@@ -255,7 +250,7 @@ install:
   - curl -L https://raw.githubusercontent.com/snmsts/roswell/release/scripts/install-for-ci.sh | sh
 
 script:
-  - run-prove quri-test.asd
++  - run-prove quri-test.asd
 ```
 
 ## Using a fork of Roswell (for developers)

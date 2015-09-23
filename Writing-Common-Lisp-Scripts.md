@@ -127,13 +127,15 @@ Well, is it fast enough now? :)
 
 When you write a script which would make other people happy, let's think about sharing it.
 The easiest way to achieve this is to just send the `.ros` file to the others.
-However, it is impractical when your script is more like a "library" which is too big to be put into a single file and better be separated in multiple files.
+However, it is impractical when your script is more like a "library" containing multiple separated source files.
 
 If you're the author of the library, then consider adding the ros file to the repository and automatically providing a roswell-installable command-line interface to it.
-The `ros` files should be located in `roswell/` subdirectory in the repository.
+The `.ros` files should be located in `roswell/` subdirectory in the repository.
 Once added, `ros install` recognizes the ros scripts in the repository.
 When `ros install <library name>` is invoked, it downloads the specified library from Quicklisp
-and then copies the script files to `~/.roswell/bin` and gives them an executable flag. As long as the PATH to `~/.roswell/bin` is resolved, those scripts are available from the command line.
+and then copies the script files to `~/.roswell/bin`.
+<!-- and gives them an executable flag. -->
+As long as the PATH to `~/.roswell/bin` is resolved, those scripts are available from the command line.
 
 ```
 $ ros install <library name>

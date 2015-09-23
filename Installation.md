@@ -1,24 +1,21 @@
-## Mac OS X
-
-If you're on Mac OS X and wanna use Homebrew, use the custom tap:
+## Mac OS X + Homebrew --- use the custom tap
 
     $ brew tap snmsts/roswell
     $ brew install roswell
 
-## Arch Linux users
-
-You can install Roswell via AUR:
+## Arch Linux --- via AUR
 
     $ yaourt -S roswell
-## Windows users
 
-You can download Roswell's newest build from appveyor's artifacts
+## Windows
+
+We kindly provide a convenient build procedure for Windows! What a fantastic experience, ain’t it? To get the latest prebuilt binary, follow the link to appveyor below, select the environment (i686 or x86_64) and proceed to the "artifacts", which shows a link to a zip file of the binary:
 
   https://ci.appveyor.com/project/snmsts/roswell
 
 ## Building from Source
 
-Instruction for the system-wide install follows:
+Instruction for the system-wide installation follows:
 
     $ git clone -b release https://github.com/snmsts/roswell.git
     $ cd roswell
@@ -27,7 +24,7 @@ Instruction for the system-wide install follows:
     $ make
     $ sudo make install
 
-*The installation directory is configurable* by specifying `--prefix` option to `./configure`. The default location is `/usr/local`. Actual binary and supporting files are finally installed into `$PREFIX/share/common-lisp/source/roswell/`.
+**The installation directory is configurable** by specifying `--prefix` option to `./configure`. The default location is `/usr/local`. Actual binary and supporting files are finally installed into `$PREFIX/share/common-lisp/source/roswell/`.
 
 This is useful when considering using roswell as a backend of CI services (e.g. travis): When you specify a directory accessible without root permission, then you can switch to the new [container-based infrastructure](http://docs.travis-ci.com/user/workers/container-based-infrastructure/) for faster startup (of the tests). Example:
 

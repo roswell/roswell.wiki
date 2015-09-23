@@ -1,11 +1,21 @@
+## Dependencies
+
++ libcurl (newer than v.XXX) : used for downloading the lisp implimentation binary etc.
++ automake and other misc. standard build environments (required when building from the source)
++ developmental headers of libcurl (required whwn building from the source)
+
 ## Mac OS X + Homebrew --- use the custom tap
 
     $ brew tap snmsts/roswell
     $ brew install roswell
 
-## Arch Linux --- via AUR
+## Linux
+
+On Arch, Roswell is available in AUR:
 
     $ yaourt -S roswell
+
+Support for other distributions/packaging system (e.g. debian-based, redhat-based) is a future work (**TODO**: verify this). However, building from the source is fairly straightforward and somewhat stable. See the last section.
 
 ## Windows
 

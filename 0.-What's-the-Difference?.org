@@ -13,35 +13,35 @@ or attention.
 
 See also: http://eudoxia.me/article/common-lisp-sotu-2015/
 
-| Category                  | Feature                                                  | Roswell | CIM                            | cl-launch             | buildapp   |
-|---------------------------+----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
-| Implementation Management | lisp impls                                               | ✔       | ✔                              | ✔                     | △         |
-|                           | lisp impls+versions                                      | ✔       | ✔                              |                       |            |
-|                           |                                                          |         |                                |                       |            |
-|---------------------------+----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
-| Scripting                 | Script templates                                         | ✔       |                                |                       |            |
-|                           | Managing scripts                                         | ✔       |                                |                       |            |
-|                           | Bundling/installing a script to/from a quicklisp library | ✔       |                                |                       |            |
-|                           | Shell integration (e.g. bash completion)                 | ✔       | ✔                              |                       |            |
-|                           |                                                          |         |                                |                       |            |
-|---------------------------+----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
-| Dumping                   | Dump feature                                             | ✔       |                                | ✔                     | ✔          |
-|                           | Managing dumped images                                   | ✔       |                                |                       |            |
-|                           |                                                          |         |                                |                       |            |
-|---------------------------+----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
-| CI integration            | Local installation (no sudo)                             | ✔       |                                |                       |            |
-|                           | Helper scripts                                           | ✔       | △ (via cl-travis)             |                       |            |
-|                           |                                                          |         |                                |                       |            |
-|---------------------------+----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
-| Quality                   | Documentation                                            | *TODO*  | ✔ man page available           | △ [[http://www.cliki.net/cl-launch][--help / cliki]]     | ✔ [[http://www.xach.com/lisp/buildapp/][web page]] |
-|                           | Code Quality                                             | clean?  | "sh circus" (シェル芸) (keens) | [[https://gitlab.common-lisp.net/xcvb/cl-launch/blob/master/89INTERNALS#L9]["Hard to Hack"]] (fare) | clean?     |
-|                           |                                                          |         |                                |                       |            |
-|---------------------------+----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
-| Others                    | Windows support                                          | ✔       |                                |                       |            |
-|                           | Eazy Upgrade                                             |         | ✔ cim get                      |                       |            |
-|                           | Practical Usecase (reputation)                           | good    | mainly on CI?                  | fair?         | good   |
-|                           | Implemented in                                           | C+lisp  | sh+lisp                        | sh+lisp               | lisp       |
-|                           |                                                          |         |                                |                       |            |
+| Feature                                                  | Roswell | CIM                            | cl-launch             | buildapp   |
+|----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
+| --- *Implementation Management*                          |         |                                |                       |            |
+| lisp impls                                               | ✔       | ✔                              | ✔                     | △         |
+| lisp impls+versions                                      | ✔       | ✔                              |                       |            |
+|----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
+| --- *Scripting*                                          |         |                                |                       |            |
+| Script templates                                         | ✔       |                                |                       |            |
+| Managing scripts                                         | ✔       |                                |                       |            |
+| Bundling/installing a script to/from a quicklisp library | ✔       |                                |                       |            |
+| Shell integration (e.g. bash completion)                 | ✔       | ✔                              |                       |            |
+|----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
+| --- *Dumping*                                            |         |                                |                       |            |
+| Dump feature                                             | ✔       |                                | ✔                     | ✔          |
+| Managing dumped images                                   | ✔       |                                |                       |            |
+|----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
+| --- *CI integration*                                     |         |                                |                       |            |
+| Local installation (no sudo)                             | ✔       |                                |                       |            |
+| Helper scripts                                           | ✔       | △ (via cl-travis)             |                       |            |
+|----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
+| --- *Quality*                                            |         |                                |                       |            |
+| Documentation                                            | *TODO*  | ✔ man page available           | △ [[http://www.cliki.net/cl-launch][--help / cliki]]     | ✔ [[http://www.xach.com/lisp/buildapp/][web page]] |
+| Code Quality                                             | clean?  | "sh circus" (シェル芸) (keens) | [[https://gitlab.common-lisp.net/xcvb/cl-launch/blob/master/89INTERNALS#L9]["Hard to Hack"]] (fare) | clean?     |
+|----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
+| --- *Others*                                             |         |                                |                       |            |
+| Windows support                                          | ✔       |                                |                       |            |
+| Eazy Upgrade                                             |         | ✔ cim get                      |                       |            |
+| Practical Usecase (reputation)                           | good    | mainly on CI?                  | fair?                 | good       |
+| Implemented in                                           | C+lisp  | sh+lisp                        | sh+lisp               | lisp       |
 
 Re: Shelly, the author (Fukamachi) declared (to be precise, "I think I heard him saying") it as deprecated and "dead" by himself.
 

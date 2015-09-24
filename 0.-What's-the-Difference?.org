@@ -41,8 +41,8 @@ See also: http://eudoxia.me/article/common-lisp-sotu-2015/
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
 | --- *Others*                                             |         |                                |                       |            |
 | Windows support                                          | ✔       |                                |                       |            |
-| Eazy Upgrade                                             |         | ✔ cim get                      |                       |            |
-| Practical Usecase (reputation)                           | good    | mainly on CI?                  | fair?                 | good       |
+| Easy Upgrade                                             |         | ✔ cim get                      |                       |            |
+| Practical Use Case (reputation)                           | good    | mainly on CI?                  | fair?                 | good       |
 | Implemented in                                           | C+lisp  | sh+lisp                        | sh+lisp               | lisp       |
 
 Re: Shelly, the author (Fukamachi) declared (to be precise, "I think I heard him saying") it as deprecated and "dead" by himself.

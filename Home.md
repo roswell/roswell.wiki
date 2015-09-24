@@ -7,5 +7,5 @@ When you find a bug, report to [GitHub Issues](https://github.com/snmsts/roswell
 Don't forget including the following information in the report:
 
 * OS and its version
-* `ros --version`
+* `ros version`
 * `ros config`

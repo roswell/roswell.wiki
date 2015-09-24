@@ -43,6 +43,6 @@ See also: http://eudoxia.me/article/common-lisp-sotu-2015/
 |                           | Implemented in                                           | C+lisp  | sh+lisp                        | sh+lisp               | lisp       |
 |                           |                                                          |         |                                |                       |            |
 
-Re: Shelly, the author (Fukamachi) declared it as deprecated and "dead" by himself.
+Re: Shelly, the author (Fukamachi) declared (to be precise, "I think I heard him saying") it as deprecated and "dead" by himself.
 
 

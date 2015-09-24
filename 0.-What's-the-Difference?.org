@@ -6,7 +6,7 @@ thoroughly depends on my (Masataro Asai aka guicho271828) personal taste
 and not subject to rigorous tests, however I hope it would give somewhat
 useful picture.
 
-The table is **NOT** a feature matrix. It is rather a feature **reputation** matrix,
+The table is *NOT* a feature matrix. It is rather a feature *reputation* matrix,
 in which ✔ means "accessible / actively supported". Thus, lack of ✔
 does not necessarily mean it is "impossible" --- it could be possible, but
 is not easily accessible due to the lack of documentation, advertisement

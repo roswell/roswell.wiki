@@ -1,3 +1,5 @@
+# -*- mode : org -*-
+
 /You might have already noticed that there are already bunch of "command
 line interface" libraries for Common Lisp. What's the difference!?/
 
@@ -18,8 +20,22 @@ See also: http://eudoxia.me/article/common-lisp-sotu-2015/
 | Feature                                                  | Roswell | CIM                            | cl-launch             | buildapp   |
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
 | --- *Implementation Management*                          |         |                                |                       |            |
-| lisp impls                                               | ✔       | ✔                              | ✔                     | △         |
-| lisp impls+versions                                      | ✔       | ✔                              |                       |            |
+| Launching a script with different lisp impls             | ✔       | ✔                              | ✔                     | △         |
+| Managing (Install, Switch) lisp impls                    | ✔       | ✔                              |                       |            |
+| Managing (Install, Switch) lisp impls+versions           | ✔       | ✔                              |                       |            |
+|----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
+| --- *Supported Impl*                                     |         |                                |                       |            |
+| sbcl                                                     | ✔       | ✔                              | ✔                     | ✔          |
+| ccl                                                      | ✔       | ✔                              | ✔                     | ✔          |
+| ecl                                                      | ✔       | ✔                              | ✔                     |            |
+| clisp                                                    | ✔       | ✔                              | ✔                     |            |
+| lispworks                                                |         |                                | ✔                     |            |
+| abcl                                                     | ✔       | ✔                              | ✔2                    |            |
+| cmucl                                                    | ✔       | ✔                              | ✔                     |            |
+| alisp (allegro)                                          | ✔       | ✔                              | ✔1                    |            |
+| gcl (obsoleted, not ANSI anyway)                         |         |                                | ✔1 (ANSI mode)        |            |
+| scienner (who cares?)                                    |         |                                | ✔1                    |            |
+| xcl (seems dead: last update 2010 Oct)                   |         |                                | ✔2                    |            |
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
 | --- *Scripting*                                          |         |                                |                       |            |
 | Script templates                                         | ✔       |                                |                       |            |
@@ -38,11 +54,12 @@ See also: http://eudoxia.me/article/common-lisp-sotu-2015/
 | --- *Quality*                                            |         |                                |                       |            |
 | Documentation                                            | *TODO*  | ✔ man page available           | △ [[http://www.cliki.net/cl-launch][--help / cliki]]     | ✔ [[http://www.xach.com/lisp/buildapp/][web page]] |
 | Code Quality                                             | clean?  | "sh circus" (シェル芸) (keens) | [[https://gitlab.common-lisp.net/xcvb/cl-launch/blob/master/89INTERNALS#L9]["Hard to Hack"]] (fare) | clean?     |
+| CI-Tested                                                | ✔       |                                |                       |            |
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
 | --- *Others*                                             |         |                                |                       |            |
 | Windows support                                          | ✔       |                                |                       |            |
 | Easy Upgrade                                             |         | ✔ cim get                      |                       |            |
-| Practical Use Case (reputation)                           | good    | mainly on CI?                  | fair?                 | good       |
+| Practical Use Case (reputation)                          | good    | mainly on CI?                  | fair?                 | good       |
 | Implemented in                                           | C+lisp  | sh+lisp                        | sh+lisp               | lisp       |
 
 Re: Shelly, the author (Fukamachi) declared (to be precise, "I think I heard him saying") it as deprecated and "dead" by himself.

@@ -39,6 +39,7 @@ See also: http://eudoxia.me/article/common-lisp-sotu-2015/
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
 | --- *Scripting*                                          |         |                                |                       |            |
 | Script templates                                         | ✔       |                                |                       |            |
+| Managing several script templates                        | ✔       |                                |                       |            |
 | Managing scripts                                         | ✔       |                                |                       |            |
 | Bundling/installing a script to/from a quicklisp library | ✔       |                                |                       |            |
 | Shell integration (e.g. bash completion)                 | ✔       | ✔                              |                       |            |
@@ -52,7 +53,7 @@ See also: http://eudoxia.me/article/common-lisp-sotu-2015/
 | Helper scripts                                           | ✔       | △ (via cl-travis)             |                       |            |
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
 | --- *Quality*                                            |         |                                |                       |            |
-| Documentation                                            | *TODO*  | ✔ man page available           | △ [[http://www.cliki.net/cl-launch][--help / cliki]]     | ✔ [[http://www.xach.com/lisp/buildapp/][web page]] |
+| Documentation                                            | *TODO(currently working on!)* | ✔ man page available           | △ [[http://www.cliki.net/cl-launch][--help / cliki]]     | ✔ [[http://www.xach.com/lisp/buildapp/][web page]] |
 | Code Quality                                             | clean?  | "sh circus" (シェル芸) (keens) | [[https://gitlab.common-lisp.net/xcvb/cl-launch/blob/master/89INTERNALS#L9]["Hard to Hack"]] (fare) | clean?     |
 | CI-Tested                                                | ✔       |                                |                       |            |
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|

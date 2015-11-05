@@ -1,6 +1,6 @@
-In [1.-Installation](1.-Installation), we described how to install roswell from the source, but it assumed the global installation.
+In [1.-Installation](1.-Installation), we described how to install roswell from the source. However, it assumed the global installation.
 
-However, local installation is available. **The installation directory is configurable** by specifying `--prefix` option to `./configure`. The default location is `/usr/local`. Actual binary and supporting files are finally installed into `$PREFIX/share/common-lisp/source/roswell/`.
+**Local installation** is available by specifying `--prefix` option to `./configure`. The default location is `/usr/local`. Actual binary and supporting files are finally installed into `$PREFIX/share/common-lisp/source/roswell/`.
 
 This is useful when using roswell as a backend of CI services (e.g. travis): When you specify a directory accessible without root permission, then you can switch to the new [container-based infrastructure](http://docs.travis-ci.com/user/workers/container-based-infrastructure/) for faster startup (of the tests). 
 

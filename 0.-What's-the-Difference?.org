@@ -1,6 +1,6 @@
 # -*- mode : org -*-
 
-/You might have already noticed that there are already bunch of "command
+/You might have already noticed that there are bunch of "command
 line interface" libraries for Common Lisp. What's the difference!?/
 
 Below is a brief comparison of different libraries. The evaluation

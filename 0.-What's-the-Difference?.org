@@ -21,8 +21,8 @@ See also: http://eudoxia.me/article/common-lisp-sotu-2015/
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
 | --- *Implementation Management*                          |         |                                |                       |            |
 | Launching a script with different lisp impls             | ✔       | ✔                              | ✔                     | △         |
-| Managing (Install, Switch) lisp impls                    | ✔       | ✔                              |                       |            |
-| Managing (Install, Switch) lisp impls+versions           | ✔       | ✔                              |                       |            |
+| Managing (install, switch) lisp impls                    | ✔       | ✔                              |                       |            |
+| Managing (install, switch) lisp impls+versions           | ✔       | ✔                              |                       |            |
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
 | --- *Supported Impl*                                     |         |                                |                       |            |
 | sbcl                                                     | ✔       | ✔                              | ✔                     | ✔          |

@@ -2,7 +2,7 @@ Welcome to the Roswell wiki!
 
 ## Found bugs?
 
-When you find a bug, report to [GitHub Issues](https://github.com/snmsts/roswell/issues).
+When you find a bug, report to [GitHub Issues](https://github.com/roswell/roswell/issues).
 
 Don't forget including the following information in the report:
 

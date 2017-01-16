@@ -47,7 +47,7 @@ You can include several script files for building the executable in your git rep
 
 # ASDF's build-system
 
-This requires users to understand lisp and launch REPL. If you provide a script that calls the script, then it falls into the same problems as the previous section.
+This requires users to understand lisp and launch REPL. If you provide a script that calls ASDF:build-system, then it falls into the same problems as the previous section.
 
 # Using Roswell
 

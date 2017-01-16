@@ -54,7 +54,7 @@ This requires users to understand lisp and launch REPL. If you provide a script 
 Roswell solves above problems by leveraging the Quicklisp's distribution and versioning system.
 
 * Instead of writing a lisp script that contains the `main` function and builds executable, write a [roswell script](https://github.com/roswell/roswell/wiki/2.-Roswell-as-a-Scripting-Environment) with a `main` function. You nor users do not have to care about how to build it.
-* Put the roswell script in the roswell/ subdirectory of the repository that *may or may not be* already available in Quicklisp.
+* Put the roswell script in the roswell/ subdirectory of the repository that *may or may not be* already available in Quicklisp, like [this](https://github.com/fukamachi/prove/tree/master/roswell).
 * Done! Now your script is available from a single command line. Example:
 
 ```

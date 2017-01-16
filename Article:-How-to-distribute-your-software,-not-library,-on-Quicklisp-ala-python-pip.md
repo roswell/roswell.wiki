@@ -33,8 +33,8 @@ This may seem the most straightforward way. Despite its simplicity, it has numer
 
 This solves the above problems, but it has other issues.
 
-* Packaging systems e.g. rpm, apt, brew, are OS specific. Poor windows users!
-* It is usually hard to put a software into packaging system. The cost of managing the package is high and as a result, usually the software is less frequently updated without the support from the huge community and userbase. It is not suitable for lean startup.
+* Packaging systems e.g. rpm, apt, brew, chocolatey (Dear Microsoft, you finally has its own package manager) are OS specific.
+* It is sometimes hard to make the software available in packaging system. The cost of managing the package is high and as a result, usually the software is less frequently updated without the support from the huge community and userbase. It is not suitable for lean startup.
 
 # Custom shell scripts, Makefile and lisp file for building
 

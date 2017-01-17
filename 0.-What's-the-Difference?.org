@@ -9,7 +9,7 @@ and not subject to rigorous tests, however I hope it would give you a grasp of t
 
 # Obscure feature is almost equivalent to be nonexistent. -- a bit too strong, since other people may know of those features.
 
-See also: http://eudoxia.me/article/common-lisp-sotu-2015/
+See also: [[http://eudoxia.me/article/common-lisp-sotu-2015][State of the Common Lisp Ecosystem, 2015]]
 
 | Feature                                                  | Roswell | CIM                            | cl-launch             | buildapp   |
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|

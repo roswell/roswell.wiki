@@ -14,7 +14,7 @@ See also: [[http://eudoxia.me/article/common-lisp-sotu-2015][State of the Common
 | Feature                                                  | Roswell | CIM                            | cl-launch             | buildapp   |
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
 | --- *Implementation Management*                          |         |                                |                       |            |
-| Launching a script with different lisp impls             | ✔       | ✔                              | ✔                     | △         |
+| Launching a script with different lisp impls             | ✔       | ✔                              | ✔                     | ⚠         |
 | Managing (install, switch) lisp impls                    | ✔       | ✔                              |                       |            |
 | Managing (install, switch) lisp impls+versions           | ✔       | ✔                              |                       |            |
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
@@ -44,10 +44,10 @@ See also: [[http://eudoxia.me/article/common-lisp-sotu-2015][State of the Common
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
 | --- *CI integration*                                     |         |                                |                       |            |
 | Local installation (no sudo)                             | ✔       |                                |                       |            |
-| Helper scripts                                           | ✔       | △ (via cl-travis)             |                       |            |
+| Helper scripts                                           | ✔       | ⚠ (via cl-travis)             |                       |            |
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|
 | --- *Quality*                                            |         |                                |                       |            |
-| Documentation                                            | ✔ organized manpage | ✔ organized man page           | △ Overlength manual @ [[http://www.cliki.net/cl-launch][--help / cliki]]     | ✔ [[http://www.xach.com/lisp/buildapp/][web page]] |
+| Documentation                                            | ✔ organized manpage | ✔ organized man page           | ⚠ Overlength manual @ [[http://www.cliki.net/cl-launch][--help / cliki]]     | ✔ [[http://www.xach.com/lisp/buildapp/][web page]] |
 | Code Quality                                             | clean?  | "sh circus" (シェル芸) (keens) | [[https://gitlab.common-lisp.net/xcvb/cl-launch/blob/master/89INTERNALS#L9]["Hard to Hack"]] (fare) | clean?     |
 | CI-Tested                                                | ✔       |                                |                       |            |
 |----------------------------------------------------------+---------+--------------------------------+-----------------------+------------|

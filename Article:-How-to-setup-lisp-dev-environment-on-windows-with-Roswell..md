@@ -8,5 +8,25 @@ I would like to change the situation by roswell but implementation of roswell wi
 this memo is to help setup lisp dev environment with roswell.
 
 # downloading roswell binary.
+download release file [Roswell-i686.zip](https://ci.appveyor.com/api/projects/snmsts/roswell-en89n/artifacts/Roswell-i686.zip?branch=release&job=Environment%3A%20MSYS2_ARCH%3Di686,%20MSYS2_BITS%3D32,%20MSYSTEM%3DMINGW32,%20METHOD%3Dcross) and extract it somewhere.
+
 # setup msys2
+lauch command prompt and execute ros.exe with parameter shell
+
+```
+ros shell
+```
+
+at first launch roswell install msys2 and launch bash of msys2.
+
 # install emacs and setup slime.
+
+```
+pacman -S emacs
+```
+
+then launch
+
+```
+ros emacs
+```

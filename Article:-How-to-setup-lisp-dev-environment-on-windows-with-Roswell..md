@@ -28,5 +28,5 @@ pacman -S emacs
 then launch
 
 ```
-ros emacs
+ros emacs &
 ```

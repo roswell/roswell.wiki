@@ -10,4 +10,4 @@ Don't forget including the following information in the report:
 * `ros version`
 * `ros config`
 
-Useful Tips in [5. FAQ](5.-FAQ) section.
+Useful Tips in [[0. FAQ|0.-FAQ]] section.

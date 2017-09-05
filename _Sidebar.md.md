@@ -6,6 +6,7 @@
 * [[Initial recommended setup]]
 * [[Upgrading Roswell]]
 * [[Local installation]]
+* [[How to setup a lisp dev environment on windows with Roswell.]]
 
 ## Roswell as a scripting environment
 
@@ -30,7 +31,6 @@
 ## Development
 
 * [[How to distribute your software, not library, on Quicklisp ala python pip]]
-* [[How to setup a lisp dev environment on windows with Roswell.]]
 * [[Reporting bugs]]
 
 ## [FAQ](FAQ)

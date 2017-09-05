@@ -15,6 +15,11 @@
 * [[List of Roswell Installable Scripts]]
 * [[Practical Usecases]]
 
+# Roswell as an implementation manager
+
+* [[Roswell as an implementation manager]]
+* [[Listing various resources]]
+
 # [FAQ](FAQ)
 
 # Development

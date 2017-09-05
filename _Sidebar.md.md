@@ -20,6 +20,13 @@
 * [[Roswell as an implementation manager]]
 * [[Listing various resources]]
 
+## Roswell as a Testing Environment
+
+* [[Roswell as a Testing Environment]]
+* [[Travis CI]]
+* [[Circle CI]]
+* [[Coveralls]]
+
 ## [FAQ](FAQ)
 
 ## Development

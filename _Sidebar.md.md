@@ -27,7 +27,10 @@
 * [[Circle CI]]
 * [[Coveralls]]
 
-## [FAQ](FAQ)
-
 ## Development
+
+* [[How to distribute your software, not library, on Quicklisp ala python pip]]
+* [[How to setup a lisp dev environment on windows with Roswell.]]
+
+## [FAQ](FAQ)
 

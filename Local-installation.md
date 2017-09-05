@@ -1,4 +1,4 @@
-In [1.-Installation](1.-Installation), we described how to install roswell from the source. However, it assumed the global installation.
+In [[Installation]], we described how to install roswell from the source. However, it assumed the global installation.
 
 **Local installation** is available by specifying `--prefix` option to `./configure`. The default location is `/usr/local`. Actual binary and supporting files are finally installed into `$PREFIX/share/common-lisp/source/roswell/`.
 

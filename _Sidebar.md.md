@@ -1,6 +1,6 @@
 * [[How is Roswell different]]
 
-## Installation
+## Getting started
 
 * [[Installation]]
 * [[Initial recommended setup]]

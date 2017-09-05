@@ -28,10 +28,9 @@
 * [[Circle CI]]
 * [[Coveralls]]
 
-## Development
+## Distributing applications
 
 * [[How to distribute your software, not library, on Quicklisp ala python pip]]
-* [[Reporting bugs]]
 
 ## [FAQ](FAQ)
 

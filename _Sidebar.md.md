@@ -1,13 +1,13 @@
 * [What is Roswell exactly ?](difference)
 
-# Installation
+## Installation
 
 * [[Installation]]
 * [[Initial recommended setup]]
 * [[Upgrading Roswell]]
 * [[Local installation]]
 
-# Roswell as a scripting environment
+## Roswell as a scripting environment
 
 * [[Roswell as a Scripting Environment]]
 * [[Advanced scripting]]
@@ -15,12 +15,12 @@
 * [[List of Roswell Installable Scripts]]
 * [[Practical Usecases]]
 
-# Roswell as an implementation manager
+## Roswell as an implementation manager
 
 * [[Roswell as an implementation manager]]
 * [[Listing various resources]]
 
-# [FAQ](FAQ)
+## [FAQ](FAQ)
 
-# Development
+## Development
 

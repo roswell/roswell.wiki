@@ -1,6 +1,5 @@
 # -*- mode : org -*-
 
-** How's Roswell different ?
 
 /You might have already noticed that there are bunch of "command
 line interface" libraries for Common Lisp. What's the difference!?/

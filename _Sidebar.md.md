@@ -1,4 +1,4 @@
-* [What is Roswell exactly ?](difference)
+* [[How is Roswell different]]
 
 ## Installation
 

@@ -7,9 +7,13 @@
 * [[Upgrading Roswell]]
 * [[Local installation]]
 
-# Roswell usage
+# Roswell as a scripting environment
 
-
+* [[Roswell as a Scripting Environment]]
+* [[Advanced scripting]]
+* [[Reducing Startup Time]]
+* [[List of Roswell Installable Scripts]]
+* [[Practical Usecases]]
 
 # [FAQ](FAQ)
 

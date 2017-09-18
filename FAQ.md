@@ -7,7 +7,7 @@ See in the [ASDF manual](http://common-lisp.net/project/asdf/asdf/Configuring-AS
 
 ### Sure, but I don't want to change the dir I'm using now.
 
-Create a symlink from  `~/.roswell/local-projects/` to whatever your favorite directory is.
+Create a symlink from  `~/.roswell/local-projects/` to whatever your favorite directory is. ASDF searches for system definitions recursively.
 
 ### My SLIME does not jump to the source code of implementation with `M-.`.
 

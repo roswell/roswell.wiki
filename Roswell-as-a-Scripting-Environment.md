@@ -97,6 +97,6 @@ $ ros exec clackup                                                ### launch the
 When you want to avoid `ros exec`, use
 
 ```
-$ echo "export PATH=\"\$HOME/.roswell/bin:\$PATH\"" >> ~/.zshrc   ### do not forget this!
+$ echo 'export PATH="$HOME/.roswell/bin:$PATH"' >> ~/.zshrc   ### do not forget this!
 $ clackup                                                         ### launch the web server!
 ```

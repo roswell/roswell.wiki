@@ -15,11 +15,11 @@ If you are using ``sbcl-bin`` with roswell, the installation doesn't include sou
 
 ### How do I customize the system-wide installation dir?
 
-See [[1.3-Local-installation]].
+See [[Local installation]].
 
 ### How to Setup Slime with Roswell?
 
-See [[1.1-Initial-Recommended-Setup]].
+See [[Initial Recommended Setup]].
 
 ## Writing & Launching Roswell Scripts
 

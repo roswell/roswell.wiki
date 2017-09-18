@@ -77,7 +77,7 @@ Once added, `ros install` recognizes the ros scripts in the repository.
 When `ros install <library name>` is invoked, it downloads the specified library from Quicklisp
 and then copies the script files to `~/.roswell/bin`.
 <!-- and gives them an executable flag. -->
-These scripts can be invoked via `ros exec <script name>`.
+These scripts can be launched via `ros exec <script name>`.
 Also, when the PATH to `~/.roswell/bin` is resolved, they are available from the command line.
 
 ```
@@ -94,9 +94,9 @@ Attempting install scripts...
 $ ros exec clackup                                                ### launch the web server!
 ```
 
-When you want to avoid `ros exec`, use
+To avoid `ros exec`, add `bin/` to the PATH variable:
 
 ```
-$ echo 'export PATH="$HOME/.roswell/bin:$PATH"' >> ~/.zshrc   ### do not forget this!
+$ echo 'export PATH="$HOME/.roswell/bin:$PATH"' >> ~/.zshrc
 $ clackup                                                         ### launch the web server!
 ```

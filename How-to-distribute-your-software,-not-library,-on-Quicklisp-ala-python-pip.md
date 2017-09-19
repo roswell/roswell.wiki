@@ -58,15 +58,18 @@ Roswell solves the above problems by leveraging Quicklisp's distribution and ver
 * Done! Now your script is available from a single command line. Example:
 
 ```
-# This is a requirement
-$ PATH=~/.roswell/bin:$PATH
-
 # install from quicklisp
 $ ros install prove
 
 # or fetch from the latest github repository [accountname]/[repo]
 $ ros install fukamachi/prove
 
+# launch ~/.roswell/bin/run-prove
+$ ros exec run-prove
+
+# Alternatively:
+$ PATH=~/.roswell/bin:$PATH
 $ which run-prove
 /home/guicho/.roswell/bin/run-prove
+$ run-prove
 ```

@@ -3,6 +3,7 @@
 + libcurl (both v3 and v4 should work) : used for downloading the lisp implementation binaries, etc.
 + automake (required when building from source)
 + developmental headers of libcurl (required when building from source)
+  + on Ubuntu, libcurl4-openssl-dev works but libcurl4-nss-dev may not work
 
 ## Mac OS X + Homebrew
 

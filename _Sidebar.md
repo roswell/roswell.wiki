@@ -5,7 +5,7 @@
 ## Getting started
 
 * [[Installation]]
-* [[Initial recommended setup]]
+* [[Initial Recommended Setup]]
 * [[Upgrading Roswell]]
 * [[Local installation]]
 * [[How to setup a lisp dev environment on windows with Roswell.]]

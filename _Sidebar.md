@@ -1,3 +1,5 @@
+## Home
+* [[Home]]
 * [[How is Roswell different]]
 
 ## Getting started
@@ -32,5 +34,6 @@
 
 * [[How to distribute your software, not library, on Quicklisp ala python pip]]
 
-## [FAQ](FAQ)
+## FAQ
 
+* [[FAQ]]

@@ -17,10 +17,10 @@ Checkout the [issues list](https://github.com/roswell/roswell/issues) if you are
 See the sidebar for details.
 
 We provide prebuilt binaries for homebrew on OSX, AUR on Arch and **also on Windows**.
-* [Linux (arch)](https://github.com/roswell/roswell/wiki/1.-Installation#linux)
-* [Mac OS X (brew)](https://github.com/roswell/roswell/wiki/1.-Installation#mac-os-x--homebrew)
+* [Linux (arch)](https://github.com/roswell/roswell/wiki/Installation#linux)
+* [Mac OS X (brew)](https://github.com/roswell/roswell/wiki/Installation#mac-os-x--homebrew)
 * [Windows](https://github.com/roswell/roswell/wiki/1.-Installation#windows)
-* [Building from Source](https://github.com/roswell/roswell/wiki/1.-Installation#building-from-source)
+* [Building from Source](https://github.com/roswell/roswell/wiki/Installation#building-from-source)
 
 ## Features
 
@@ -31,7 +31,7 @@ We provide prebuilt binaries for homebrew on OSX, AUR on Arch and **also on Wind
 * **Novel** : Better integration to the command-line interface (Bash completion, etc)
 * **Novel** : Infrastructure for bundling/installing the scripts to/from a quicklisp system
 * **Novel** : Better support for Windows environment (tested exhaustively)
-* **Novel** : Better integration to CI environment (e.g. [Travis-CI](https://github.com/roswell/roswell/wiki/4.1-Travis-CI), [CircleCI](https://github.com/roswell/roswell/wiki/4.2-Circle-CI), [Coveralls](https://github.com/roswell/roswell/wiki/4.3-Coverall))
+* **Novel** : Better integration to CI environment (e.g. [Travis-CI](https://github.com/roswell/roswell/wiki/4.1-Travis-CI), [CircleCI](https://github.com/roswell/roswell/wiki/4.2-Circle-CI), [Coveralls](https://github.com/roswell/roswell/wiki/Coveralls))
 
 ## Usage
 

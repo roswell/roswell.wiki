@@ -63,7 +63,7 @@ $ fact.ros 10
 Factorial 10 = 3628800
 ```
 
-Though it falls through CL debugger if there's no arguments or non-integer value, I assume it's okay for now as a simple example ;) For further details, see [this article](2.0-Advanced-scripting-with-roswell).
+Though it falls through CL debugger if there's no arguments or non-integer value, I assume it's okay for now as a simple example ;) For further details, see [this article](Advanced-scripting-with-roswell).
 
 ## Distributing Scripts via Quicklisp
 

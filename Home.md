@@ -19,7 +19,7 @@ See the sidebar for details.
 We provide prebuilt binaries for homebrew on OSX, AUR on Arch and **also on Windows**.
 * [Linux (arch)](https://github.com/roswell/roswell/wiki/Installation#linux)
 * [Mac OS X (brew)](https://github.com/roswell/roswell/wiki/Installation#mac-os-x--homebrew)
-* [Windows](https://github.com/roswell/roswell/wiki/1.-Installation#windows)
+* [Windows](https://github.com/roswell/roswell/wiki/Installation#windows)
 * [Building from Source](https://github.com/roswell/roswell/wiki/Installation#building-from-source)
 
 ## Features

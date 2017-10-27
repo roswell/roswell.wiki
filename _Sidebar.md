@@ -17,6 +17,7 @@
 * [[Reducing Startup Time]]
 * [[List of Roswell Installable Scripts]]
 * [[Practical Usecases]]
+* [[Building images and executables]]
 
 ## Roswell as an implementation manager
 

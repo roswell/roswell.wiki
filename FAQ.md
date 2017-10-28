@@ -43,6 +43,10 @@ $ ros dynamic-space-size=2000 -- ...
 
 On sbcl, try `#+sbcl (sb-ext:enable-debugger)`. You may use other impl-specific interfaces in other implementations.
 
+### I gave a script a large (~100k) arglist, caused a memory exhaust
+
+Consider letting the script read the data from the standard input.
+
 ### Quick recipe for building a binary with my private subprojects
 
 1. Place your subprojects under the main projects.

@@ -21,6 +21,10 @@ See [[Local installation]].
 
 See [[Initial Recommended Setup]].
 
+### Why is Roswell's Quicklisp dist old and older than mine in Slime ?
+
+You probably didn't setup Slime with Roswell.
+
 ## Writing & Launching Roswell Scripts
 
 ### How are roswell scripts evaluated?

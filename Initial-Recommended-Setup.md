@@ -1,5 +1,7 @@
 ## Setting up Emacs and SLIME
 
+This section is not mandatory to use Roswell, but if you skip it Roswell's Quicklisp dist and packages will be out of sync and you will have to update them yourself in the context of your scripts.
+
 * Run the following command on the command line:
   * `ros install slime` (from release 16.12.8.72)
   * Add the following lines to init.el, as suggested by the message

@@ -1,3 +1,5 @@
+After installation, don't miss the recommended setup. It is necessary to link Slime with Roswell so that installing packages with Slime does this in the context of Roswell.
+
 ## Dependencies
 
 + libcurl (both v3 and v4 should work) : used for downloading the lisp implementation binaries, etc.

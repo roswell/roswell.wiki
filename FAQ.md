@@ -57,7 +57,7 @@ At the moment, you should obtain a fresh random state inside the script by `(set
 
 ### The script stops working when used as a CRON script
 
-PATH is set differently under CRON. Use the absolute path for the `ros` command in the script.
+PATH is set differently under CRON. ~~Use the absolute path for the `ros` command in the script.~~ Instead of modifying the script, set set up the PATH from the caller in `crontab`.
 
 ### Quick recipe for building a binary with my private subprojects
 

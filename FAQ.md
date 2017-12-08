@@ -55,6 +55,10 @@ Consider letting the script read the data from the standard input.
 
 At the moment, you should obtain a fresh random state inside the script by `(setf *random-state* (make-random-state t))`.
 
+### The script stops working when used as a CRON script
+
+PATH is set differently under CRON. Use the absolute path for the `ros` command in the script.
+
 ### Quick recipe for building a binary with my private subprojects
 
 1. Place your subprojects under the main projects.

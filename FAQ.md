@@ -51,6 +51,10 @@ On sbcl, try `#+sbcl (sb-ext:enable-debugger)`. You may use other impl-specific 
 
 Consider letting the script read the data from the standard input.
 
+### My roswell script uses a fixed random seed.
+
+At the moment, you should obtain a fresh random state inside the script by `(setf *random-state* (make-random-state t))`.
+
 ### Quick recipe for building a binary with my private subprojects
 
 1. Place your subprojects under the main projects.

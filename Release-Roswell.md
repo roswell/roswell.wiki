@@ -36,7 +36,7 @@ git push
 
 5. in case of tag not assigned.
 
-wait until ci finish.
+wait until ci finish. then do below.
 
 ```
 ros script/release.ros release-2

@@ -1,6 +1,6 @@
 written by: Masataro Asai
 
-# Introduction
+## Introduction
 
 Most libraries in Quicklisp are created for lispers' sake, i.e. they are meant for lisp programmers who write lisp softwares. In comparison, many libraries in Python's `pip` also come with command-line interfaces. For example:
 
@@ -18,9 +18,9 @@ Ruby gems also have similar functionality.
 
 This feature is crucial when you want your **software** to be used by non-lisp users.
 Here, I distinguish **libraries** and **software**, **software** meaning being stand-alone. They are useful tools for their own specific tasks. The `cfncluster` above is a tool for managing AWS cluster as a supercomputer. 
-In contrast, **libraries** are for writing softwares. In order to use them you have to know how to write software in the target programming language. Sadly, most people don't understand Lisp but we cannot change this fact (or [we don't want to](http://paulgraham.com/avg.html)). But you **DO** want people to use your **software** for your career, money or your personal satisfaction.
+In contrast, **libraries** are for writing software. In order to use them you have to know how to write software in the target programming language. Sadly, most people don't understand Lisp but we cannot change this fact (or [we don't want to](http://paulgraham.com/avg.html)). But you **DO** want people to use your **software** for your career, money or your personal satisfaction.
 
-Softwares need to be black-boxes. Users usually do not care whether it is written in C or python or Lisp. They are happy as long as they are usable, useful, fast and flexible. They do not want to know lisp-specific issues. They do not want to learn how to build a lisp executable. They do not want to know where Quicklisp stores its downloaded archives and unpacks them into. They want software and not lisp.
+Software need to be black-boxes. Users usually do not care whether it is written in C or python or Lisp. They are happy as long as they are usable, useful, fast and flexible. They do not want to know lisp-specific issues. They do not want to learn how to build a lisp executable. They do not want to know where Quicklisp stores its downloaded archives and unpacks them into. They want software and not lisp.
 
 There are many ways to distribute lisp **software**, but they are usually cumbersome, fail to hide the internals, or have some other drawbacks. We first review these approaches and then show how Roswell solves this.
 
@@ -29,14 +29,14 @@ There are many ways to distribute lisp **software**, but they are usually cumber
 This may seem the most straightforward way. Despite its simplicity, it has numerous drawbacks:
 
 * There is no concept of *installing* or *uninstalling*. Users have to manage the downloaded binaries by themselves. They have to set up the central location for the downloaded lisp binaries by themselves. There is no central location from where to download the binaries, either.
-* There is no concept of *updating* or *versions* whatsoever. Each binary may have `--version` option, but this is hardly coherent across different softwares. You can include the version number in the file name of the binary, but then you end up specifing the name each time from the command line (e.g. `$ cfncluster-1.1.1`), or you build another system for managing them (or use Roswell!)
+* There is no concept of *updating* or *versions* whatsoever. Each binary may have `--version` option, but this is hardly coherent across different software. You can include the version number in the file name of the binary, but then you end up specifying the name each time from the command line (e.g. `$ cfncluster-1.1.1`), or you build another system for managing them (or use Roswell!)
 
 ## Distributing the binary from Packaging System
 
 This solves the above problems, but it has other issues.
 
 * Packaging systems e.g. rpm, apt, brew, chocolatey (Dear Microsoft, you finally have your own package manager) are OS-specific.
-* It is sometimes hard to make the software available in packaging system. The cost of managing the package is high and as a result, usually the software is less frequently updated without the support from the huge community and userbase. It is not suitable for lean startups.
+* It is sometimes hard to make the software available in packaging system. The cost of managing the package is high and as a result, usually the software is less frequently updated without the support from the huge community and user base. It is not suitable for lean startups.
 
 ## Custom shell scripts, Makefile and lisp file for building
 
@@ -56,7 +56,7 @@ This requires users to understand lisp and launch REPL. If you provide a script 
 Roswell solves the above problems by leveraging Quicklisp's distribution and versioning system.
 
 * Instead of writing a lisp script that contains the `main` function and builds an executable, write a [roswell script](https://github.com/roswell/roswell/wiki/Roswell-as-a-Scripting-Environment) with a `main` function. Neither you nor your users have to care about how to build it.
-* Put the roswell script in the roswell/ subdirectory of the repository that *may or may not be* already available in Quicklisp, like [this](https://github.com/fukamachi/prove/tree/master/roswell).
+* Put the roswell script in the roswell/ subdirectory of the repository. It does not have to be in Quicklisp, since Roswell have github-installation facility. See man page for `ros-install(8)`.
 * Done! Now your script is available from a single command line. Example:
 
 ```

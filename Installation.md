@@ -30,6 +30,12 @@ It's same way.
 
 On Ubuntu/Debian, there seems to be someone who managed to install from the release tarball or the deb file in https://github.com/roswell/roswell/releases .
 
+If you want to get a latest debian package, you can do that with;
+
+```
+curl -sOL `curl -s https://api.github.com/repos/roswell/roswell/releases/latest | jq -r '.assets | .[] | select(.name|test("deb$")) | .browser_download_url'`
+```
+
 ## Windows
 
 We provide a convenient build procedure for Windows! (Fantastic and unusual experience for Common Lisp, ain't it?) 

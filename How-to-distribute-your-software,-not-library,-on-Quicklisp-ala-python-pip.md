@@ -82,6 +82,7 @@ Roswell can automatically compile the installed script so that the later invocat
 In order to make it compilable, add `-m <name>` to the fourth line of the script.
 
 **Note**: Compilation happens only when the script is located in `.roswell/bin`, i.e. when it was already `ros install`ed.
+**Bug**: Compilation may run again and again when the fourth line does not include the implementation specifier `-L sbcl-bin`.
 
 ```
 #!/bin/sh

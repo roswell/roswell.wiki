@@ -15,6 +15,7 @@ These commands can be installed by `ros install package-name`, e.g. `ros install
 * asd-generator @ https://github.com/phoe-krk/asd-generator
 * asdf-viz @ https://github.com/guicho271828/asdf-viz
 * cldomain @ http://40ants.com/cldomain/ an extension for the Sphinx documentation generation tool that allow sphinx to generate documentation for Common Lisp libraries.
+* [cxxr/lem](https://github.com/cxxxr/lem) - a full-featured zero-configuration Common Lisp editor, also with an Electron version.
 * [koji-kojiro/cl-repl](https://github.com/koji-kojiro/cl-repl),  A full-featured ipython-like repl.
 
 Below are just ideas .... send the pull request adding the roswell scripts, let the [incidents](https://en.wikipedia.org/wiki/Roswell_UFO_incident) happen!!!

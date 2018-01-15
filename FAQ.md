@@ -12,7 +12,7 @@ Quicklisp, ASDF, or Quicklisp libraries installed by Roswell does not affect, no
 
 Implementations installed by Roswell does not affect, nor is affected by, the implementations already installed on the system. However, roswell is able to use those systems by `ros use <IMPL>/system` (e.g. `ros use sbcl/system`) or `ros -L <IMPL>/system ...` which uses the binary visible from PATH.
 
-Roswell does not write to system configuration files nor user configuration files outside roswell, such as `.profile`, `.bashrc`, `.emacs` or `.sbclrc`.
+Roswell does not write to system configuration files nor user configuration files outside roswell, such as `.profile`, `.bashrc`, `.emacs` or `.sbclrc`. Nor does Roswell magically alter the environment variables like PATH.
 
 ## Roswell Usage & Customization
 ### Where should I put my local projects?

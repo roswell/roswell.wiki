@@ -6,7 +6,7 @@ Installing roswell on linux causes the core C runtime (e.g. `ros` binary) in `/u
 You can optionally change this installation directory by `./configure --prefix=/path/`. See [Local installation](https://github.com/roswell/roswell/wiki/Local-installation).
 
 Roswell *DOES NOT* use this directory for its runtime operation (subcommands like `ros install sbcl`).
-Files downloaded/created/manipulated by Roswell are kept under `~/.roswell` directory by default. It is completely safe to remove this directory without affect the integrity of the system, nor roswell itself. Removing this directory means resetting Roswell to the blank state, just like removing `~/.mozilla` for firefox which removes all of your preferences/history/plugins.
+Files downloaded/created/manipulated by Roswell are kept under `~/.roswell` directory. It is completely safe to remove this directory without affect the integrity of the system, nor roswell itself. Removing this directory means resetting Roswell to the blank state, just like removing `~/.mozilla` for firefox which removes all of your preferences/history/plugins.
 
 Quicklisp, ASDF, or Quicklisp libraries installed by Roswell does not affect, nor is affected by, the Quicklisp, ASDF, or the libraries that you installed manually. Roswell downloads and keeps them separately under `~/.roswell`.
 

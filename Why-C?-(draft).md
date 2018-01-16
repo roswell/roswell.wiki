@@ -1,6 +1,6 @@
 Initial draft
 
-* It should build on a non-conventional environment.
+* It should build in a non-conventional environment.
   * For example, Windows servers where basic unix-compatible shell is not available.
   * Old linux servers with an incompatible libc version, possibly the kernel is also older.
   * BSD or other non-conventional OSes.

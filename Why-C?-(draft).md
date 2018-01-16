@@ -1,0 +1,9 @@
+Initial draft
+
+* It should build on a non-conventional environment.
+  * For example, Windows servers where basic unix-compatible shell is not available.
+  * Old linux servers with an incompatible libc version, possibly the kernel is also older.
+  * BSD or other non-conventional OSes.
+* Its requirement should be small and conventional, easy to persuade the management. In roswell, it is just a C compiler suite and the curl header, to be able to work in a network-restricted old corporate server without sudo access.
+* Perl launches itself under 0.01sec, Python does it under 0.02sec, making them reasonable choices for writing command line scripts. At the time of starting the project, we once considered writing roswell in lisp. However, there was no lisp implementation that can launch itself, parse the arguments and `exec` the dispatched implementation (e.g. `ros -L ccl`) in a memory-restricted environment under 0.1 sec. This hinders the application of lisp taking a nice part of a sequence of command lines under `for` loop.
+   * We did not agree that "we have REPL so we don't need CLI". Instead we say "lisp has a nice REPL but it lacks a coherent, usable CLI". Lacking is lacking, and the rejection is just a sour grape situation. Lisp should have both.

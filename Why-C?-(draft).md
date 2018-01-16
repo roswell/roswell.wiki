@@ -1,7 +1,7 @@
 Initial draft
 
 * It should build in a non-conventional environment.
-  * For example, Windows servers where basic unix-compatible shell is not available.
+  * For example, Windows servers where a basic unix-compatible shell is not available.
   * Old linux servers with an incompatible libc version, possibly the kernel is also older.
   * BSD or other non-conventional OSes.
 * Its requirement should be small and conventional. They should be something easy for you to persuade the management to install them, or something that is already available. In roswell, it is just a C compiler suite, the curl header and autotools.

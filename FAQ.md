@@ -2,7 +2,7 @@
 
 Roswell keeps its effect on the system to the minimum.
 
-Installing roswell on linux causes the core C runtime (e.g. `ros` binary) in `/usr/local/bin/` and a few lisp files under `/usr/local/etc/roswell`. They are completely safe to remove once you decide to remove roswell.
+Installing roswell on linux causes the core C runtime (`ros` binary) in `/usr/local/bin/` and a few lisp files under `/usr/local/etc/roswell`. They are completely safe to remove once you decide to remove roswell.
 You can optionally change this installation directory by `./configure --prefix=/path/`. See [Local installation](https://github.com/roswell/roswell/wiki/Local-installation).
 
 Roswell *DOES NOT* use this directory for its runtime operation (subcommands like `ros install sbcl`).

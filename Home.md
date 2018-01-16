@@ -12,6 +12,8 @@ Roswell also works on other operating systems, but currently some parts or featu
 
 Checkout the [issues list](https://github.com/roswell/roswell/issues) if you are interested in what's lacking.
 
+For those who are hesitant, here is the [Policy on how Roswell affects/manipulates your system](https://github.com/roswell/roswell/wiki/FAQ#policy-on-how-roswell-affectsmanipulates-your-system).
+
 ## Installation, Dependency & Usage
 
 See the sidebar for details.

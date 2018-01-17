@@ -3,6 +3,7 @@ Initial draft
 * It should build in a non-conventional environment.
   * For example, Windows servers where a basic unix-compatible shell is not available.
   * Old linux servers with an incompatible libc version, possibly the kernel is also older.
+  * Memory-restricted environment, e.g. embedded devices. Being written in C, you could also cross-compile roswell. (Roswell is still useful assuming it has a network access)
   * BSD or other non-conventional OSes.
 * Its requirement should be small and conventional. They should be something easy for you to persuade the management to install them, or something that is already available. In roswell, it is just a C compiler suite, the curl header and autotools.
 * Execution speed and memory footprint.

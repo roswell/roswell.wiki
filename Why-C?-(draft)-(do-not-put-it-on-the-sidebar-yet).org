@@ -24,7 +24,8 @@ Initial draft
 | time ./myecl                            | 0.123     | standalone executable of hello world in [[https://common-lisp.net/project/ecl/static/manual/ch34s06.html#idm45432024690304][ECL tutorial]] |
 |-----------------------------------------+-----------+---------------------------------------------------------------------------------|
 | *Roswell*                               |           |                                                                                 |
-| time ros -L sbcl +Q -e "(print :hi)"    | 0.167s    | +Q for disabling quicklisp                                                      |
+| time ros -L sbcl-bin +Q -e "(print :hi)"    | 0.084s    | +Q for disabling quicklisp. sbcl-bin enables a fasl cache for startup files|
+| time ros -L sbcl +Q -e "(print :hi)"    | 0.167s    |                                                       |
 | time ros -L ccl-bin +Q -e "(print :hi)" | 0.114s    |                                                                                 |
 | time ros -L ecl +Q -e "(print :hi)"     | 0.603s    |                                                                                 |
 |-----------------------------------------+-----------+---------------------------------------------------------------------------------|

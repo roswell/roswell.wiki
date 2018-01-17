@@ -43,7 +43,13 @@ real	0m0.114s
 user	0m0.072s
 sys	0m0.020s
 
-                                           #  for reference: sbcl without roswell
+$ time ros -L ecl +Q -e "(print :hi)"
+
+:HI 
+real	0m0.603s
+user	0m0.620s
+sys	0m0.036s
+                                           #  for reference: sbcl without roswell.
 $ time sbcl --eval "(print :hi)" --quit
 This is SBCL 1.3.3.debian, an implementation of ANSI Common Lisp.
 More information about SBCL is available at <http://www.sbcl.org/>.

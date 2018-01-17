@@ -42,4 +42,19 @@ $ time ros -L ccl-bin +Q -e "(print :hi)"
 real	0m0.114s
 user	0m0.072s
 sys	0m0.020s
+
+                                           #  for reference: sbcl without roswell
+$ time sbcl --eval "(print :hi)" --quit
+This is SBCL 1.3.3.debian, an implementation of ANSI Common Lisp.
+More information about SBCL is available at <http://www.sbcl.org/>.
+
+SBCL is free software, provided as is, with absolutely no warranty.
+It is mostly in the public domain; some portions are provided under
+BSD-style licenses.  See the CREDITS and COPYING files in the
+distribution for more information.
+
+:HI 
+real	0m0.013s
+user	0m0.004s
+sys	0m0.008s
 ```

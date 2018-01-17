@@ -27,7 +27,7 @@ real	0m0.006s
 user	0m0.008s
 sys	0m0.000s
 
-                                                       # +Q for disable loading quicklisp
+                                                       # +Q for disabling quicklisp
 $ time ros -L sbcl +Q -e "(print :hi)"
 
 :HI 

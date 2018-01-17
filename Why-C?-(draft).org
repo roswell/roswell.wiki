@@ -15,20 +15,16 @@ Initial draft
    + This hinders the application of lisp taking a nice part of a sequence of command lines under `for` loop.
    + We did not agree that "we have REPL so we don't need CLI". Instead we say "lisp has a nice REPL but it lacks a coherent, usable CLI". Lacking is lacking, and the rejection is just a sour grape situation. Lisp should have both.
 
-| command                                 | real time | comment                              |
-|-----------------------------------------+-----------+--------------------------------------|
-| time python -c "print('hi')"            | 0.021s    |                                      |
-| time perl -e "print('hi')"              | 0.006s    |                                      |
-|-----------------------------------------+-----------+--------------------------------------|
-| time ros -L sbcl +Q -e "(print :hi)"    | 0.167s    | +Q for disabling quicklisp           |
-| time ros -L ccl-bin +Q -e "(print :hi)" | 0.114s    |                                      |
-| time ros -L ecl +Q -e "(print :hi)"     | 0.603s    |                                      |
-|-----------------------------------------+-----------+--------------------------------------|
-|                                         |           |                                      |
-| time sbcl --eval "(print :hi)" --quit   | 0.013s    | for reference: sbcl without roswell. |
-|                                         |           |                                      |
-| time ./myecl                            | 0.123     | for reference: standalone executable |
-|                                         |           | of hello world program made by       |
-|                                         |           | following the [[https://common-lisp.net/project/ecl/static/manual/ch34s06.html#idm45432024690304][ECL tutorial]]           |
-
-
+| command                                 | real time | comment                                                                         |
+|-----------------------------------------+-----------+---------------------------------------------------------------------------------|
+| Reference                               |           |                                                                                 |
+| time python -c "print('hi')"            | 0.021s    |                                                                                 |
+| time perl -e "print('hi')"              | 0.006s    |                                                                                 |
+| time sbcl --eval "(print :hi)" --quit   | 0.013s    | for reference: sbcl without roswell.                                            |
+| time ./myecl                            | 0.123     | for reference: standalone executable of hello world program in the [[https://common-lisp.net/project/ecl/static/manual/ch34s06.html#idm45432024690304][ECL tutorial]] |
+|-----------------------------------------+-----------+---------------------------------------------------------------------------------|
+| Roswell                                 |           |                                                                                 |
+| time ros -L sbcl +Q -e "(print :hi)"    | 0.167s    | +Q for disabling quicklisp                                                      |
+| time ros -L ccl-bin +Q -e "(print :hi)" | 0.114s    |                                                                                 |
+| time ros -L ecl +Q -e "(print :hi)"     | 0.603s    |                                                                                 |
+|-----------------------------------------+-----------+---------------------------------------------------------------------------------|

@@ -1,6 +1,6 @@
 Initial draft
 
-* It should build in a **non-conventional environment**.
+* Supporting **non-conventional environment**.
   * For example, Windows servers where a basic unix-compatible shell is not available.
   * Old linux servers with an incompatible libc version, possibly the kernel is also older.
   * Memory-restricted environment, e.g. embedded devices. Being written in C, you could also cross-compile roswell. (Roswell is still useful assuming it has a network access)
@@ -8,7 +8,7 @@ Initial draft
 * Its **requirement should be small and conventional**. They should be something easy for you to persuade the management to install them, or something that is already available. In roswell, it is just a C compiler suite, the curl header and autotools.
 * **Package manager friendly** (although not fully exploited yet)
   * With conventional autotools, the effort for building a package (e.g. apt package) would be minimized, riding on the existing tutorials for packaging etc.
-* Execution speed and memory footprint.
+* **Execution speed and memory footprint.**
    * Perl launches itself under 0.01sec, Python does it under 0.02sec, making them reasonable choices for writing command line scripts.
    * At the time of starting the project, we once considered writing roswell in lisp. However, there was no lisp implementation that can launch itself, parse the arguments and `exec` the dispatched implementation in a memory-restricted environment under 0.1 sec.
    * This is added to the launch time of the dispatched implementation.

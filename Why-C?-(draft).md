@@ -5,5 +5,32 @@ Initial draft
   * Old linux servers with an incompatible libc version, possibly the kernel is also older.
   * BSD or other non-conventional OSes.
 * Its requirement should be small and conventional. They should be something easy for you to persuade the management to install them, or something that is already available. In roswell, it is just a C compiler suite, the curl header and autotools.
-* Perl launches itself under 0.01sec, Python does it under 0.02sec, making them reasonable choices for writing command line scripts. At the time of starting the project, we once considered writing roswell in lisp. However, there was no lisp implementation that can launch itself, parse the arguments and `exec` the dispatched implementation (e.g. `ros -L ccl`) in a memory-restricted environment under 0.1 sec. This hinders the application of lisp taking a nice part of a sequence of command lines under `for` loop.
+* Execution speed and memory footprint.
+   * Perl launches itself under 0.01sec, Python does it under 0.02sec, making them reasonable choices for writing command line scripts.
+   * At the time of starting the project, we once considered writing roswell in lisp. However, there was no lisp implementation that can launch itself, parse the arguments and `exec` the dispatched implementation in a memory-restricted environment under 0.1 sec.
+   * This is added to the launch time of the dispatched implementation.
+   * This hinders the application of lisp taking a nice part of a sequence of command lines under `for` loop.
    * We did not agree that "we have REPL so we don't need CLI". Instead we say "lisp has a nice REPL but it lacks a coherent, usable CLI". Lacking is lacking, and the rejection is just a sour grape situation. Lisp should have both.
+
+
+```
+$ time ros +Q -e "(print :hi)" # +Q disables loading quicklisp
+
+:HI 
+real	0m0.180s
+user	0m0.124s
+sys	0m0.032s
+
+$ time python -c "print('hi')"
+hi
+
+real	0m0.021s
+user	0m0.012s
+sys	0m0.008s
+
+$ time perl -e "print('hi')"
+hi
+real	0m0.006s
+user	0m0.008s
+sys	0m0.000s
+```

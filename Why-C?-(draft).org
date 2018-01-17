@@ -19,8 +19,16 @@ Initial draft
 |-----------------------------------------+-----------+--------------------------------------|
 | time python -c "print('hi')"            | 0.021s    |                                      |
 | time perl -e "print('hi')"              | 0.006s    |                                      |
+|-----------------------------------------+-----------+--------------------------------------|
 | time ros -L sbcl +Q -e "(print :hi)"    | 0.167s    | +Q for disabling quicklisp           |
 | time ros -L ccl-bin +Q -e "(print :hi)" | 0.114s    |                                      |
 | time ros -L ecl +Q -e "(print :hi)"     | 0.603s    |                                      |
+|-----------------------------------------+-----------+--------------------------------------|
+|                                         |           |                                      |
 | time sbcl --eval "(print :hi)" --quit   | 0.013s    | for reference: sbcl without roswell. |
+|                                         |           |                                      |
+| time ./myecl                            | 0.123     | for reference: standalone executable |
+|                                         |           | of hello world program made by       |
+|                                         |           | following the [[https://common-lisp.net/project/ecl/static/manual/ch34s06.html#idm45432024690304][ECL tutorial]]           |
+
 

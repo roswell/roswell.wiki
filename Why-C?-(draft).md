@@ -14,13 +14,6 @@ Initial draft
 
 
 ```
-$ time ros +Q -e "(print :hi)" # +Q disables loading quicklisp
-
-:HI 
-real	0m0.180s
-user	0m0.124s
-sys	0m0.032s
-
 $ time python -c "print('hi')"
 hi
 
@@ -33,4 +26,20 @@ hi
 real	0m0.006s
 user	0m0.008s
 sys	0m0.000s
+
+                                                       # +Q for disable loading quicklisp
+$ time ros -L sbcl +Q -e "(print :hi)"
+
+:HI 
+real	0m0.167s
+user	0m0.140s
+sys	0m0.012s
+
+$ time ros -L ccl-bin +Q -e "(print :hi)"
+
+:HI 
+
+real	0m0.114s
+user	0m0.072s
+sys	0m0.020s
 ```

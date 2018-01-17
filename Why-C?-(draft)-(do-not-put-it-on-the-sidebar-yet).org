@@ -1,4 +1,4 @@
-Initial draft by Masataro Asai
+by Masataro Asai, with additional comments by Masatoshi Sano
 
 + Supporting *non-conventional environment*.
   + For example, Windows servers where a basic unix-compatible shell is not available.

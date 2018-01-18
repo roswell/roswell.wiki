@@ -17,7 +17,7 @@ Roswell does not write to system configuration files nor user configuration file
 ## Roswell Usage & Customization
 ### Where should I put my local projects?
 
-Roswell adds `~/.roswell/local-projects/` to ASDF's source registry (from version 0.0.3.34).
+Roswell adds `~/.roswell/local-projects/` to ASDF's source registry during the initialization.
 `~/common-lisp/` is also available, as it's the default local directory ASDF uses to look for systems.
 See in the [ASDF manual](http://common-lisp.net/project/asdf/asdf/Configuring-ASDF.htm) for further information.
 

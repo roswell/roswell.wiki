@@ -19,17 +19,18 @@ by Masataro Asai, complemented with additional comments by Masatoshi Sano
    + You might say, "CLI is not the right way to use Lisp". There is no RIGHT way to use Lisp, unlike other languages that don't trust programmers and put needless restrictions on us.
    + "/Shut the fuck up and write some code/" -- /Linus Torvalds/. If you think you can write a better alternative to Roswell, *do it yourself and show us*. We are happy to change ships when it happens.
 
-| command                                 | real time | comment                                                                         |
-|-----------------------------------------+-----------+---------------------------------------------------------------------------------|
-| *Reference*                             |           |                                                                                 |
-| time python -c "print('hi')"            | 0.021s    |                                                                                 |
-| time perl -e "print('hi')"              | 0.006s    |                                                                                 |
-| time sbcl --eval "(print :hi)" --quit   | 0.013s    | sbcl without roswell.                                            |
-| time ./myecl                            | 0.123     | standalone executable of hello world in [[https://common-lisp.net/project/ecl/static/manual/ch34s06.html#idm45432024690304][ECL tutorial]] |
-|-----------------------------------------+-----------+---------------------------------------------------------------------------------|
-| *Roswell*                               |           |                                                                                 |
-| time ros -L sbcl-bin +Q -e "(print :hi)"    | 0.084s    | +Q for disabling quicklisp. sbcl-bin enables a fasl cache for startup files|
-| time ros -L sbcl +Q -e "(print :hi)"    | 0.167s    |                                                       |
-| time ros -L ccl-bin +Q -e "(print :hi)" | 0.114s    |                                                                                 |
-| time ros -L ecl +Q -e "(print :hi)"     | 0.603s    |                                                                                 |
-|-----------------------------------------+-----------+---------------------------------------------------------------------------------|
+| command                                  | real time | comment                                                                     |
+|------------------------------------------+-----------+-----------------------------------------------------------------------------|
+| *Reference*                              |           |                                                                             |
+| time python -c "print('hi')"             | 0.021s    |                                                                             |
+| time perl -e "print('hi')"               | 0.006s    |                                                                             |
+| time sbcl --eval "(print :hi)" --quit    | 0.013s    | sbcl without roswell.                                                       |
+| time ./myecl                             | 0.123s    | standalone executable of hello world in [[https://common-lisp.net/project/ecl/static/manual/ch34s06.html#idm45432024690304][ECL tutorial]]                        |
+| time cl-launch -l sbcl -i "(print :hi)"  | 0.779s    | sbcl and cl-launch installed from debian APT.                               |
+|------------------------------------------+-----------+-----------------------------------------------------------------------------|
+| *Roswell*                                |           |                                                                             |
+| time ros -L sbcl-bin +Q -e "(print :hi)" | 0.084s    | +Q for disabling quicklisp. sbcl-bin enables a fasl cache for startup files |
+| time ros -L sbcl +Q -e "(print :hi)"     | 0.167s    |                                                                             |
+| time ros -L ccl-bin +Q -e "(print :hi)"  | 0.114s    |                                                                             |
+| time ros -L ecl +Q -e "(print :hi)"      | 0.603s    |                                                                             |
+|------------------------------------------+-----------+-----------------------------------------------------------------------------|

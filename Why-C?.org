@@ -29,7 +29,7 @@ by Masataro Asai, complemented with additional comments by Masatoshi Sano
 | time cl-launch -l sbcl -i "(print :hi)"  | 0.779s    | sbcl and cl-launch installed from debian APT.                               |
 |------------------------------------------+-----------+-----------------------------------------------------------------------------|
 | *Roswell*                                |           |                                                                             |
-| time ros -L sbcl-bin +Q -e "(print :hi)" | 0.084s    | +Q for disabling quicklisp. sbcl-bin enables a fasl cache for startup files |
+| time ros -L sbcl-bin +Q -e "(print :hi)" | 0.084s    | +Q for disabling quicklisp. sbcl-bin enables fasl caching for startup files |
 | time ros -L sbcl +Q -e "(print :hi)"     | 0.167s    |                                                                             |
 | time ros -L ccl-bin +Q -e "(print :hi)"  | 0.114s    |                                                                             |
 | time ros -L ecl +Q -e "(print :hi)"      | 0.603s    |                                                                             |

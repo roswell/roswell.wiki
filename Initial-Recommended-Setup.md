@@ -36,9 +36,9 @@ Slime also has another (and historically newer) interface for switching between 
 
 ## Configuring the environment
 
-To have the Roswell `configdir` be somewhere other than your home directory, set the environment variable `ROSWELL_HOME`:
+To have `.roswell` in somewhere other than your home directory, set the environment variable `ROSWELL_HOME`:
 
 ```shell
 export ROSWELL_HOME=/tmp
-ros init # will create /tmp/.roswell and install files there instead of ~/.roswell
+ros setup # will create /tmp/.roswell and install files there instead of ~/.roswell
 ```

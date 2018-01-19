@@ -1,18 +1,16 @@
-## Policy on How Roswell affects/manipulates your system
+## Roswell Installation
 
-Roswell keeps its effect on the system to the minimum.
+### How does Roswell change my system?
 
-Installing roswell on linux causes the core C runtime (`ros` binary) in `/usr/local/bin/` and a few lisp files under `/usr/local/etc/roswell`. They are completely safe to remove once you decide to remove roswell.
-You can optionally change this installation directory by `./configure --prefix=/path/`. See [Local installation](https://github.com/roswell/roswell/wiki/Local-installation).
+See [[Policy on how Roswell affects or manipulates your system]].
 
-Roswell *DOES NOT* use this directory for its runtime operation (subcommands like `ros install sbcl`).
-Files downloaded/created/manipulated by Roswell are kept under `~/.roswell` directory. It is completely safe to remove this directory without affect the integrity of the system, nor roswell itself. Removing this directory means resetting Roswell to the blank state, just like removing `~/.mozilla` for firefox which removes all of your preferences/history/plugins.
+### Why is Roswell core written in C?
 
-Quicklisp, ASDF, or Quicklisp libraries installed by Roswell does not affect, nor is affected by, the Quicklisp, ASDF, or the libraries that you installed manually. Roswell downloads and keeps them separately under `~/.roswell`.
+See [[Why C?]]
 
-Implementations installed by Roswell does not affect, nor is affected by, the implementations already installed on the system. However, roswell is able to use those systems by `ros use <IMPL>/system` (e.g. `ros use sbcl/system`) or `ros -L <IMPL>/system ...` which uses the binary visible from PATH.
+### How do I customize the system-wide installation dir?
 
-Roswell does not write to system configuration files nor user configuration files outside roswell, such as `.profile`, `.bashrc`, `.emacs` or `.sbclrc`. Nor does Roswell magically alter the environment variables like PATH.
+See [[Local installation]].
 
 ## Roswell Usage & Customization
 ### Where should I put my local projects?
@@ -29,10 +27,6 @@ Create a symlink from  `~/.roswell/local-projects/` to whatever your favorite di
 
 If you are using ``sbcl-bin`` with roswell, the installation doesn't include source code. You need to install the source via `ros install sbcl[/version] --without-install` which downloads the sbcl source code for sbcl-bin.
 
-### How do I customize the system-wide installation dir?
-
-See [[Local installation]].
-
 ### How to Setup Slime with Roswell?
 
 See [[Initial Recommended Setup]].
@@ -40,6 +34,13 @@ See [[Initial Recommended Setup]].
 ### Why is Roswell's Quicklisp dist old and older than mine in Slime ?
 
 You probably didn't setup Slime with Roswell.
+
+You probably have been using slime and quicklisp when you installed Roswell.
+If you didn't touch the emacs settings, your slime is the old slime you have been using, and the quicklisp visible from your slime is the quicklisp that you installed.
+
+However, Roswell installs and use a new quicklisp directory installed separately under `~/.roswell`, and your slime does not tell the underlying lisp to look up this directory on the startup.
+The easiest way to achieve the best result is to follow the instruction for installing slime for roswell, which can be found here: 
+ [[Initial Recommended Setup]].
 
 ## Writing & Launching Roswell Scripts
 

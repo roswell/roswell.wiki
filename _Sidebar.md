@@ -30,6 +30,7 @@
 * [[Travis CI]]
 * [[Circle CI]]
 * [[Coveralls]]
+* [[Roswell in Virtual Environments]]
 
 ## Distributing applications
 

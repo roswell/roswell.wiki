@@ -68,3 +68,8 @@ On [FreeBSD](https://www.freebsd.org/) replace the first line with `sudo pkg ins
 You may also need to set the include and library search paths prior to running `configure`.
 
     LDFLAGS="-L/usr/local/lib/" CFLAGS="-I/usr/local/include/" ./configure
+
+With nix ([NixOS](http://nixos.org/)'s package manager) you can compile with this command:
+```sh
+nix-shell -p autoconf automake curl --command 'sh -c "./bootstrap && ./configure && make"'
+```

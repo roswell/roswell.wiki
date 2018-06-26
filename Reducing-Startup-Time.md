@@ -32,7 +32,7 @@ Factorial 10 = 3628800
 
 It's mildly better.
 
-# Reducing the Startup Time : Step 2 -- Making Executables (dump)
+# Step 2 -- Making Executables (dump)
 
 Roswell also provides a command to convert a script into an executable, `ros build`:
 

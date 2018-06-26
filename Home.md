@@ -12,11 +12,12 @@ Checkout the [issues list](https://github.com/roswell/roswell/issues) if you are
 
 For those who are hesitant, here is the [[Policy on how Roswell affects or manipulates your system]].
 
-## Installation, Dependency & Usage
+## Installation, Tutorials
 
 See [Installation guide](https://github.com/roswell/roswell/wiki/Installation) for details.
+We provide prebuilt binaries for various package managers. Instances include homebrew (OSX), AUR (Arch linux), dpkg (Debian/Ubuntu) (experimental), and **Windows**. Building from the source is also available.
 
-We provide prebuilt standalone binaries (tarballs for Linux/OSX, zip for windows) as well as packages for various package managers. Instances include *homebrew* (OSX), *AUR* (Arch linux), *dpkg* (Debian/Ubuntu) (experimental, as a .deb package). Building from the source is also available.
+After the installation, we strongly recommend following [[Initial Recommended Setup]].
 
 ## Features
 

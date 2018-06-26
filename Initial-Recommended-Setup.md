@@ -22,10 +22,27 @@ Initially, the implementation is set to SBCL. You can later check it with `ros c
 
 For Vim, an equivalent of SLIME called [slimv](https://www.vim.org/scripts/script.php?script_id=2531) is available.
 There is a [tutorial](https://kovisoft.bitbucket.io/tutorial.html) for installing it.
+After the installation, add the following commands to `.vimrc`:
+
+```.vimrc
+let g:slimv_swank_cmd = "!ros -e '(ql:quickload :swank) (swank:create-server)' wait &"
+let g:slimv_lisp = 'ros run'
+let g:slimv_impl = 'sbcl'
+```
 
 ## for Atom editor
 
+If you are an Atom user, [atom-slime](https://github.com/sjlevine/atom-slime) package is available.
+Follow the tutorial on the website, and specify the Roswell executable `ros` as the lisp implementation.
 
+If you are running it on Windows, you may have to create an ASDF config file 
+`C:\Users\your-name\AppData\Local\config\common-lisp\source-registry.conf` as follows:
+
+```lisp
+(:source-registry
+  (:tree "/Users/your-name/.roswell/lisp/quicklisp/dists/quicklisp/software/")
+  :INHERIT-CONFIGURATION)
+```
 
 # Complete!
 

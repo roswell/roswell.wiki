@@ -2,10 +2,14 @@
 * [[Home]]
 * [[How is Roswell different]]
 
-## Getting started
+## Getting started / Tutorials
 
 * [[Installation]]
 * [[Initial Recommended Setup]]
+* [[Roswell as a Scripting Environment]]
+
+## Advanced Installation
+
 * [[Upgrading Roswell]]
 * [[Local installation]]
 * [[How to setup a lisp dev environment on windows with Roswell.]]

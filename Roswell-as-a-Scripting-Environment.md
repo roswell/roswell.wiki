@@ -67,6 +67,8 @@ Factorial 10 = 3628800
 
 Though it falls through CL debugger if there's no arguments or non-integer value, I assume it's okay for now as a simple example ;) For further details, see [this article](Advanced-scripting).
 
+Another thing you may notice is the speed --- why it takes so long to just compute the factorial? It is due to the slow startup time, and you can easily reduce it. See [[Reducing Startup Time]].
+
 ## Distributing Scripts via Quicklisp (for advanced users)
 
 When you write a script which would make other people happy, let's think about sharing it.

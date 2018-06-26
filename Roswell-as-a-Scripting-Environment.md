@@ -1,8 +1,10 @@
 Although Roswell is a unified interface to Common Lisp implementations, it also encourages writing scripts with it. A "Roswell script" is an implementation-independent script which can be invoked from a shell command line, launched by Roswell and run under standard CL environment.
 
-* A roswell script can be **distributed using quicklisp's infrastructure** (if you are a library author), and **installed** with `ros install [system]`, i.e., those scripts are made available anywhere in your system.
+> *To relatively new users of common lisp*: Roswell scripts are just like shell scripts, but for lisp. Most tutorials you will find on the internet will be assuming a REPL (read-eval-print-loop), but you can do the same thing in a file.
 
-* Also, the script can be dumped into an executable binary for the distribution purpose or for reducing the startup time. Each subsection below describes each feature.
+> *To advanced users*: Compared to writing a normal lisp script (e.g. by `#!/usr/bin/sbcl -l`), Roswell scripts have the following advantages:
+> * A roswell script can be *distributed using quicklisp's infrastructure* (if you are a library author), and *installed* with `ros install [system]`, i.e., those scripts are made available anywhere in your system.
+> * Also, the script can be dumped into an executable binary for the distribution purpose or for reducing the startup time. Each subsection below describes each feature.
 
 ## Initialising a Roswell Script
 
@@ -65,7 +67,7 @@ Factorial 10 = 3628800
 
 Though it falls through CL debugger if there's no arguments or non-integer value, I assume it's okay for now as a simple example ;) For further details, see [this article](Advanced-scripting).
 
-## Distributing Scripts via Quicklisp
+## Distributing Scripts via Quicklisp (for advanced users)
 
 When you write a script which would make other people happy, let's think about sharing it.
 The easiest way to achieve this is to just send the `.ros` file to the others.

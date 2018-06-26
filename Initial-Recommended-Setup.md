@@ -1,4 +1,5 @@
-## Setting up Emacs and SLIME
+# Setting up SLIME
+## for Emacs
 
 This section is not mandatory to use Roswell, but if you skip it Roswell's Quicklisp dist and packages will be out of sync and you will have to update them yourself in the context of your scripts.
 
@@ -16,7 +17,17 @@ This section is not mandatory to use Roswell, but if you skip it Roswell's Quick
 The actual implementation launched by roswell depends on the current configuration.
 Initially, the implementation is set to SBCL. You can later check it with `ros config` and change it with `ros use`.
 
-## Advanced users section
+## for vim
+
+## for Atom editor
+
+
+
+# Complete!
+
+*To new lisp users*: Setting up a lisp environment with Roswell is complete with this step. Launch SLIME and enjoy the REPL, write a script following the tutorial ([[Roswell as a Scripting Environment]]), or proceed to [[Basic Usage]] if you want to learn more about Roswell.
+
+# Advanced users section
 
 Slime also has another (and historically newer) interface for switching between multiple lisps through a variable `slime-lisp-implementations`. Expert lispers may already have this variable customized and if you are a bit conservative you might want to add roswell as just one of them. The following sample code does not override the existing setting:
 ```elisp

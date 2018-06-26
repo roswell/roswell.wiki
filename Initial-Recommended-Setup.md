@@ -1,12 +1,13 @@
 # Setting up SLIME
-## for Emacs
 
-This section is not mandatory to use Roswell, but if you skip it Roswell's Quicklisp dist and packages will be out of sync and you will have to update them yourself in the context of your scripts.
+This section is not mandatory to use Roswell, but we strongly recommend following the instructions below.
+
+## for Emacs
 
 * Run the following command on the command line:
   * `ros install slime`
      <!-- (from release 16.12.8.72) -- this is pretty old, so removed -->
-  * Add the following lines to init.el, as suggested by the message
+* Add the following lines to init.el, as suggested by the message
   * `(load (expand-file-name "~/.roswell/helper.el"))`
 * Also add the following lines to init.el.
 
@@ -18,6 +19,9 @@ The actual implementation launched by roswell depends on the current configurati
 Initially, the implementation is set to SBCL. You can later check it with `ros config` and change it with `ros use`.
 
 ## for vim
+
+For Vim, an equivalent of SLIME called [slimv](https://www.vim.org/scripts/script.php?script_id=2531) is available.
+There is a [tutorial](https://kovisoft.bitbucket.io/tutorial.html) for installing it.
 
 ## for Atom editor
 

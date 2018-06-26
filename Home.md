@@ -14,11 +14,9 @@ For those who are hesitant, here is the [[Policy on how Roswell affects or manip
 
 ## Installation, Dependency & Usage
 
-See the sidebar for details.
+See [Installation guide](https://github.com/roswell/roswell/wiki/Installation) for details.
 
 We provide prebuilt binaries for various package managers. Instances include homebrew (OSX), AUR (Arch linux), dpkg (Debian/Ubuntu) (experimental), and **Windows**. Building from the source is also available.
-* [Installation guide](https://github.com/roswell/roswell/wiki/Installation)
-* [Releases](https://github.com/roswell/roswell/releases)
 
 ## Features
 

@@ -15,7 +15,7 @@ After installation, don't miss the recommended setup. It is necessary to link Sl
 
 On [Arch](https://www.archlinux.org/), Roswell is available in AUR:
 
-    $ yaourt -S roswell
+    $ aurman -S roswell
 
 On [Void](https://www.voidlinux.eu/), Roswell is available in xbps:
 

@@ -13,7 +13,7 @@ See [[Why C?]]
 See [[Local installation]].
 
 ## Roswell Usage & Customization
-### my .sbclrc are note loaded!!
+### my .sbclrc are not loaded!!
 
 for standardize command line behavior roswell's init script are `~/.roswell/init.lisp` only. The file 
 are referred from all of common lisp implementation which are invoked from roswell.(if not inovoked with `+R`)

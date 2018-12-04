@@ -12,7 +12,7 @@
 
 * [[Upgrading Roswell]]
 * [[Local installation]]
-* [[How to setup a lisp dev environment on windows with Roswell.]]
+* [[How to setup a lisp dev environment on windows with Roswell]]
 
 ## Roswell as a scripting environment
 

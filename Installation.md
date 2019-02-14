@@ -17,7 +17,7 @@ On [Arch](https://www.archlinux.org/), Roswell is available in AUR:
 
     $ aurman -S roswell
 
-On [Void](https://www.voidlinux.eu/), Roswell is available in xbps:
+On [Void](https://voidlinux.org/), Roswell is available in xbps:
 
  <pre><code>$ sudo xbps-install -S roswell</code></pre>
 

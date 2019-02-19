@@ -36,6 +36,8 @@ If you want to get a latest debian package, you can do that with;
 curl -sOL `curl -s https://api.github.com/repos/roswell/roswell/releases/latest | jq -r '.assets | .[] | select(.name|test("deb$")) | .browser_download_url'`
 ```
 
+(you need [jq](https://stedolan.github.io/jq/) superior to 1.4)
+
 ## Windows
 
 We provide a convenient build procedure for Windows! (Fantastic and unusual experience for Common Lisp, ain't it?) 

@@ -49,7 +49,9 @@ To get the latest prebuilt binary, just follow the link corresponding to your en
 
 Instructions for a system-wide installation follows. The `./configure` script has several useful options, see `./configure --help` for details. Note this instruction is for Debian based Linux (Debian, Ubuntu, Mint, etc.).
 
-    if which apt-get > /dev/null; then sudo apt-get -y install git build-essential automake libcurl4-openssl-dev;fi
+On Debian/Ubuntu, in a nutshell:
+
+    sudo apt-get -y install git build-essential automake libcurl4-openssl-dev
     git clone -b release https://github.com/roswell/roswell.git
     cd roswell
     sh bootstrap
@@ -60,7 +62,8 @@ Instructions for a system-wide installation follows. The `./configure` script ha
 
 On some versions, [`sudo apt-get install zlib1g-dev` may also be necessary](https://github.com/roswell/roswell/issues/152).
 
-If you are using a Red Hat based Linux (Fedora, CentOS), replace the first line with 
+On a Red Hat based Linux (Fedora, CentOS), replace the first line with 
+
 * `sudo dnf install automake libcurl-devel` or
 * `sudo yum install automake libcurl-devel` (git, make, etc. are installed by default on these Linux).
 * On CentOS [`sudo yum install zlib-devel` may also be necessary](https://github.com/roswell/roswell/issues/152).

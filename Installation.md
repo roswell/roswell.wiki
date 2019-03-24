@@ -62,6 +62,19 @@ On Debian/Ubuntu, in a nutshell:
 
 On some versions, [`sudo apt-get install zlib1g-dev` may also be necessary](https://github.com/roswell/roswell/issues/152).
 
+To avoid system-wide installation,
+
+    git clone -b release https://github.com/roswell/roswell.git
+    cd roswell
+    sh bootstrap
+    ./configure --prefix=$HOME/.local
+    make
+    make install
+    echo 'PATH=$HOME/.local/bin:$PATH' >> ~/.profile
+    PATH=$HOME/.local/bin:$PATH ros setup
+
+(for more details see [Local-installation](../Local-installation))
+
 On a Red Hat based Linux (Fedora, CentOS), replace the first line with 
 
 * `sudo dnf install automake libcurl-devel` or

@@ -12,7 +12,7 @@ Example:
     $ git clone -b release https://github.com/roswell/roswell.git
     $ cd roswell
     $ sh bootstrap
-    $ ./configure --prefix ~/.local/
+    $ ./configure --prefix=$HOME/.local/
     $ make && make install              ### in this case, no sudo is required!
     $ ~/.local/bin/ros
 

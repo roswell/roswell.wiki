@@ -40,7 +40,6 @@ curl -sOL `curl -s https://api.github.com/repos/roswell/roswell/releases/latest 
 
 ## Windows
 
-We provide a convenient build procedure for Windows! (Fantastic and unusual experience for Common Lisp, ain't it?) 
 To get the latest prebuilt binary, just follow the link corresponding to your environment (i686 or x86_64).
 
 * [Roswell-x86_64.zip](https://ci.appveyor.com/api/projects/snmsts/roswell-en89n/artifacts/Roswell-x86_64.zip?branch=master&job=Environment%3A%20MSYS2_ARCH%3Dx86_64,%20MSYS2_BITS%3D64,%20MSYSTEM%3DMINGW64,%20METHOD%3Dcross)

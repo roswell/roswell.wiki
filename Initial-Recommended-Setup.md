@@ -32,7 +32,7 @@ let g:slimv_impl = 'sbcl'
 
 ## for Atom editor
 
-If you are an Atom user, [slima](https://atom.io/packages/slima) package is available.
+If you are an Atom user, the [slima](https://atom.io/packages/slima) package is available.
 Follow the tutorial on the website, and specify the Roswell executable `ros` as the lisp implementation.
 
 If you are running it on Windows, you may have to create an ASDF config file 

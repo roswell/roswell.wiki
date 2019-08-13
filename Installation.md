@@ -23,6 +23,12 @@ On [Void](https://voidlinux.org/), Roswell is available in xbps:
 
  <pre><code>$ sudo xbps-install -S roswell</code></pre>
 
+on [Gentoo](https://www.gentoo.org/), Roswell is available in [portage](https://packages.gentoo.org/packages/dev-lisp/roswell):
+
+    $ emerge --ask dev-lisp/roswell
+
+(Please note that you cannot install Roswell and `dev-libs/librouteros` simultaneously due to [binary file collision](https://bugs.gentoo.org/691754).)
+
 Support for other distributions/packaging systems (e.g. debian-based, redhat-based) is future work. However, building from source is fairly straightforward and somewhat stable. See the last section.
 
 Or, you can use [linuxbrew](http://linuxbrew.sh/).

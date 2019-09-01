@@ -1,10 +1,10 @@
-[GitHub Actions](https://github.com/features/actions) is an automation service by GitHub. Its notable advantages are seamless GitHub integration and good OS support -- Ubuntu, macOS and Windows.
+[GitHub Actions](https://github.com/features/actions) is an automation service from GitHub. Its notable advantages are seamless GitHub integration and better OS support -- Ubuntu, macOS and Windows.
 
-It's still in limited public beta and the API is likely to change. We're working on its testing to provide better experience with GitHub Actions, but please remember its still quite experimental.
+It's still in limited public beta and the API is likely to change. We're working on to improve its experience with Roswell, but please remember it is still quite experimental.
 
 ## Getting Started
 
-Add a workflow YAML file at `.github/workflows/ci.yaml` something like this:
+Add a workflow YAML file at `.github/workflows/ci.yml` something like this:
 
 ```yaml
 name: CI

@@ -33,6 +33,7 @@
 * [[Roswell as a Testing Environment]]
 * [[Travis CI]]
 * [[Circle CI]]
+* [[GitHub Actions]]
 * [[Coveralls]]
 * [[Roswell in Virtual Environments]]
 

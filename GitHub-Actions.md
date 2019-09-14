@@ -38,12 +38,15 @@ jobs:
 ## Known issues
 
 * The latest `install-for-ci.sh` is required until [158bdeb6](https://github.com/roswell/roswell/commit/158bdeb63e0238b80a8e2cad7e9fd33011b732f3) will have been released.
-* \[Windows\] `ROSWELL_INSTALL_DIR` has to be set `/usr` on Windows because `/usr/local/bin` is not in PATH.
+* \[Windows\] `ROSWELL_INSTALL_DIR` has to be set `/c/roswell` on Windows
+  * Because `/usr/local/bin` is not in PATH.
+  * `/usr/bin` is in PATH, but its actual directory path is under `C:/Program Files/` and Roswell can't be executed when its pathname containing spaces.
+  * Roswell exe file will be installed at `/c/roswell/bin/ros`.
 * \[Windows\] Roswell scripts can't be executed with cmd.exe
-  * Execute them through `ros` command like `ros %userprofile%\.roswell\bin\rove`
+  * Execute them through `ros` command like `C:\roswell\bin\ros %userprofile%\.roswell\bin\rove`
   * Use `bash` by setting `jobs.<job-id>.steps.shell` to `bash`.
 * \[Windows\] ASDF configuration is not set
-  * Set the source registry by yourself like `ros -S . -s rove -e ...`
+  * Set the source registry by yourself like `/c/roswell/bin/ros -S . -s rove -e ...`
 
 ## See Also
 

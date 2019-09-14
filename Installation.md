@@ -48,10 +48,11 @@ curl -sOL `curl -s https://api.github.com/repos/roswell/roswell/releases/latest 
 
 ## Windows
 
-To get the latest prebuilt binary, just follow the link corresponding to your environment (i686 or x86_64).
+To get the latest binary, just follow the link corresponding to your environment at the latest release page.
 
-* [Roswell-x86_64.zip](https://ci.appveyor.com/api/projects/snmsts/roswell-en89n/artifacts/Roswell-x86_64.zip?branch=master&job=Environment%3A%20MSYS2_ARCH%3Dx86_64,%20MSYS2_BITS%3D64,%20MSYSTEM%3DMINGW64,%20METHOD%3Dcross)
-* [Roswell-i686.zip](https://ci.appveyor.com/api/projects/snmsts/roswell-en89n/artifacts/Roswell-i686.zip?branch=master&job=Environment%3A%20MSYS2_ARCH%3Di686,%20MSYS2_BITS%3D32,%20MSYSTEM%3DMINGW32,%20METHOD%3Dcross)
+* [Latest release](https://github.com/roswell/roswell/releases)
+  * roswell_<version>_i686.zip for 64bit
+  * roswell_<version>_amd64.zip for 32bit
 
 ## Building from Source
 

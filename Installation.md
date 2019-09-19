@@ -36,7 +36,12 @@ It's same way.
 
     $ brew install roswell
 
-On Ubuntu/Debian, there seems to be someone who managed to install from the release tarball or the deb file in https://github.com/roswell/roswell/releases .
+On Ubuntu/Debian, there seems to be someone who managed to install from the release tarball or the deb file in https://github.com/roswell/roswell/releases, for example:
+
+```
+$ curl -L https://github.com/roswell/roswell/releases/download/v19.08.10.101/roswell_19.08.10.101-1_amd64.deb --output roswell.deb
+$ sudo dpkg -i roswell.deb
+```
 
 If you want to get a latest debian package, you can do that with;
 

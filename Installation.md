@@ -74,7 +74,7 @@ On Debian/Ubuntu, in a nutshell:
     sudo make install
     ros setup
 
-On some versions, [`sudo apt-get install zlib1g-dev` may also be necessary](https://github.com/roswell/roswell/issues/152).
+On some versions, `sudo apt-get install zlib1g-dev` [may also be necessary](https://github.com/roswell/roswell/issues/152).
 
 To avoid system-wide installation,
 

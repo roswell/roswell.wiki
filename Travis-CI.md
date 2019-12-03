@@ -33,7 +33,6 @@ addons:
   apt:
     packages:
       - libc6-i386
-      - openjdk-7-jre
 
 env:
   global:

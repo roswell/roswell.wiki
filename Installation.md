@@ -51,6 +51,18 @@ curl -sOL `curl -s https://api.github.com/repos/roswell/roswell/releases/latest 
 
 (you need [jq](https://stedolan.github.io/jq/) superior to 1.4)
 
+## FreeBSD
+
+Roswell is available in the [FreeBSD ports tree](https://www.freebsd.org/ports/). To install it system-wide
+
+    $ cd /usr/ports/devel/roswell 
+    $ sudo make install
+
+To avoid system-wide installation, simply define a `PREFIX` (must be an absolute path)
+
+    $ cd /usr/ports/devel/roswell
+    $ sudo make PREFIX=/usr/home/<username>/.local install 
+
 ## Windows
 
 Using [Scoop](http://scoop.sh/).

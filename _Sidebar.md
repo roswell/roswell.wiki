@@ -45,7 +45,7 @@
 
 * [[FAQ]]
 
-## For Developpers/Maintainers
+## For Developers/Maintainers
 
 * [[Release Roswell]]
 * [[Support New implementation]]

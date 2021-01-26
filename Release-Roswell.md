@@ -12,7 +12,7 @@ Anyone who have access right to Roswell repository.
 1. prepare Changelog
 
 ```
-git checkout master; grep master-changelog ChangeLog || ros scripts/release.ros changelog
+make release-changelog
 ```
 
 2. edit Changelog
@@ -22,24 +22,26 @@ with seeing [commit log](https://github.com/roswell/roswell/commits/master).
 3. decide new version
 
 ```
-ros script/release.ros prepare
+make release-prepare
 ```
 
 version asked. just press enter.
 
+
 4. release
 
 ```
-ros script/release.ros release
-git push
+make release-commit
 ```
 
-5. in case of tag not assigned.
-
-wait until ci finish. then do below.
+5. push.
 
 ```
-ros script/release.ros release-2
-git push
-git push --tags
+make release-push
+```
+
+then type push commands which are shown.
+
+```
+
 ```

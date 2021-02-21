@@ -103,7 +103,7 @@ To avoid system-wide installation,
     echo 'PATH=$HOME/.local/bin:$PATH' >> ~/.profile
     PATH=$HOME/.local/bin:$PATH ros setup
 
-(for more details see [Local-installation](../Local-installation))
+(for more details see [[Local installation]])
 
 On a Red Hat based Linux (Fedora, CentOS), replace the first line with 
 

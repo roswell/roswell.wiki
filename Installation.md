@@ -31,7 +31,7 @@ on [Gentoo](https://www.gentoo.org/), Roswell is available in [portage](https://
 
 Support for other distributions/packaging systems (e.g. debian-based, redhat-based) is future work. However, building from source is fairly straightforward and somewhat stable. See the last section.
 
-Or, you can use [linuxbrew](http://linuxbrew.sh/).
+Or, you can use [Homebrew](https://brew.sh/).
 It's same way.
 
     $ brew install roswell

@@ -58,3 +58,9 @@ Factorial 10 = 3628800
 ```
 
 Well, is it fast enough now? :)
+
+# Step 3 -- disable core compression
+
+`ros build` enables core compression by default in order to significantly reduce your binary size (from about 120MB to 30MB), but this adds a non-insignificant overhead to startup times of about 150ms.
+
+Disable core compression with `ros build --disable-compression <app.ros>`.

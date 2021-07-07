@@ -15,6 +15,10 @@ Note: **This may be your first experience with Lisp and you might have tried oth
 
 ## Linux
 
+On [Alpine](https://alpinelinux.org/), Roswell is available in edge:
+
+    $ apk add --repository=http://dl-cdn.alpinelinux.org/alpine/edge/testing roswell
+
 On [Arch](https://www.archlinux.org/), Roswell is available in AUR:
 
     $ yay -S roswell

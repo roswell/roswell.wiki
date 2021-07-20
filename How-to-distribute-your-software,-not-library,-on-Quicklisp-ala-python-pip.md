@@ -107,4 +107,6 @@ exec ros -Q -L sbcl-bin -m speed -- $0 "$@"
 ;;; vim: set ft=lisp lisp:
 ```
 
+## List of Roswell installable scripts
 
+We have a non-exhaustive list here: https://github.com/roswell/roswell/wiki/List-of-Roswell-Installable-Scripts You can add yours!

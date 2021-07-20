@@ -21,6 +21,7 @@ These commands can be installed by `ros install package-name`, e.g. `ros install
 * [fukamachi/psychiq](https://github.com/fukamachi/psychiq) - a redis-based background job processing, inspired by Ruby's Sidekiq (and compatible with its web UI).
 * [yitzchak/common-lisp-jupyter](https://github.com/yitzchak/common-lisp-jupyter) - A Common Lisp kernel for Jupyter.
 * run-fiveam by `ros install`[`ci-utils`](https://github.com/neil-lindquist/ci-utils)
+* [vindarel/pipelines-viewer](https://github.com/vindarel/pipelines-viewer) - A simple script to view the status of your latest Gitlab pipelines. `ros install vindarel/pipelines-viewer`.
 
 Below are just ideas .... send the pull request adding the roswell scripts, let the [incidents](https://en.wikipedia.org/wiki/Roswell_UFO_incident) happen!!!
 

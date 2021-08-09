@@ -9,9 +9,14 @@ Note: **This may be your first experience with Lisp and you might have tried oth
 + developmental headers of libcurl (required when building from source)
   + on Ubuntu, libcurl4-openssl-dev works but libcurl4-nss-dev may not work
 
-## Mac OS X + Homebrew
+## Mac OS X
+Roswell is available in Homebrew and MacPorts. For Homebrew:
 
     $ brew install roswell
+
+For MacPorts:
+
+    $ sudo port install roswell
 
 ## Linux
 

@@ -7,6 +7,7 @@
 * [[Installation]]
 * [[Initial Recommended Setup]]
 * [[Roswell as a Scripting Environment]]
+* [[ros template]]
 
 ## Advanced Installation
 

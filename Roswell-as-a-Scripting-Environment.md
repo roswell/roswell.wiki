@@ -3,7 +3,7 @@ Although Roswell is a unified interface to Common Lisp implementations, it also 
 > *To relatively new users of common lisp*: Roswell scripts are just like shell scripts, but for lisp. Most tutorials you will find on the internet will be assuming a REPL (read-eval-print-loop), but you can do the same thing in a file.
 
 > *To advanced users*: Compared to writing a normal lisp script (e.g. by `#!/usr/bin/sbcl -l`), Roswell scripts have the following advantages:
-> * A roswell script can be *distributed using quicklisp's infrastructure* (if you are a library author), and *installed* with `ros install [system]`, i.e., those scripts are made available anywhere in your system.
+> * A roswell script can be *distributed using quicklisp's infrastructure* (if you are a library author), and *installed* into `~/.roswell/bin` with `ros install [system]`. By adding the directory to `$PATH`, those scripts are made available from the shell.
 > * Also, the script can be dumped into an executable binary for the distribution purpose or for reducing the startup time. Each subsection below describes each feature.
 
 ## Initialising a Roswell Script

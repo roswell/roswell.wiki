@@ -64,3 +64,7 @@ Well, is it fast enough now? :)
 `ros build` enables core compression by default in order to significantly reduce your binary size (from about 120MB to 30MB), but this adds a non-insignificant overhead to startup times of about 150ms.
 
 Disable core compression with `ros build --disable-compression <app.ros>`.
+
+There are several more options to `ros build` which are useful for reducing the binary size (with less reliability).
+Note that they are *not* useful for making the startup time faster, though: They are only useful for reducing the binary size.
+See `man ros-build` for the detailed usage.

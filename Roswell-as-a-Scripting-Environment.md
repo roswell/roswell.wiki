@@ -6,7 +6,7 @@ Although Roswell is a unified interface to Common Lisp implementations, it also 
 > * A roswell script can be *distributed using quicklisp's infrastructure* (if you are a library author), and *installed* into `~/.roswell/bin` with `ros install [system]`. By adding the directory to `$PATH`, those scripts are made available from the shell.
 > * Also, the script can be dumped into an executable binary for the distribution purpose or for reducing the startup time. Each subsection below describes each feature.
 
-## Initialising a Roswell Script
+## Writing a Roswell Script
 
 To start, run `ros init` in your terminal:
 
@@ -36,7 +36,7 @@ exec ros -Q -- $0 "$@"
   (declare (ignorable argv)))
 ```
 
-This looks a little bit hacky. It actually is a shell script which `exec` Roswell immediately. Roswell runs the same script, skips multi-line comments, reads the rest of the file as a Common Lisp program, and finally invokes a function `main` with command-line arguments.
+Something magical seems to be happening in the beginning of the script. It actually is a shell script which `exec` Roswell immediately. Roswell runs the same script, skips multi-line comments, reads the rest of the file as a Common Lisp program, and finally invokes a function `main` with command-line arguments.
 
 Here's an example program which takes the exact one argument and prints its factorial:
 
@@ -69,15 +69,65 @@ Though it falls through CL debugger if there's no arguments or non-integer value
 
 Another thing you may notice is the speed --- why it takes so long to just compute the factorial? It is due to the slow startup time, and you can easily reduce it. See [[Reducing Startup Time]].
 
-## Distributing Scripts via Quicklisp (for advanced users)
+## Bundling scripts with an ASDF system / Distributing scripts via Quicklisp
 
 When you write a script which would make other people happy, let's think about sharing it.
 The easiest way to achieve this is to just send the `.ros` file to the others.
 However, it is impractical when your script is more like a "library" containing multiple separated source files.
 
-If you're the author of the library, then consider adding the ros file to the repository and automatically providing a roswell-installable command-line interface to it.
+If you're an author of the library, then consider adding the ros file to the repository, which automatically provides a roswell-installable command-line interface to it.
 The `.ros` files should be located in `roswell/` subdirectory in the repository.
-Once added, `ros install` recognizes the ros scripts in the repository.
+Once added, `ros install` recognizes the ros scripts in the subdirectory.
+
+Let's make our factorial into an asdf system for example.
+We separate the library part and the "main script" part of the factorial into two files,
+where the former goes to the main source tree recognized by ASDF,
+and the latter goes to a roswell script under `roswell/`.
+
+An example directory looks like:
+
+```
++ factorial/
+  + factorial.asd
+  + roswell/
+    + fact.ros
+  + src/
+    + factorial.lisp
+```
+
+#### **`src/factorial.lisp`**
+```common-lisp
+(defpackage :factorial
+  (:use :cl)
+  (:export :fact))
+(in-package :factorial)
+(defun fact (n)
+  (if (zerop n)
+      1
+      (* n (fact (1- n)))))
+```
+
+#### **`roswell/fact.ros`**
+```common-lisp
+#!/bin/sh
+#|-*- mode:lisp -*-|#
+#|
+exec ros -Q -- $0 "$@"
+|#
+
+(progn ;;init forms
+  (ros:ensure-asdf)
+  #+quicklisp (ql:quickload '(:factorial) :silent t)
+  )
+
+(defun main (n &rest argv)
+  (declare (ignore argv))
+  (format t "~&Factorial ~D = ~D~%" n (factorial:fact (parse-integer n))))
+```
+
+
+## Installing a script(s) bundled with an ASDF system / distributed via Quicklisp
+
 When `ros install <library name>` is invoked, it downloads the specified library from Quicklisp
 and then copies the script files to `~/.roswell/bin`.
 <!-- and gives them an executable flag. -->
@@ -88,7 +138,26 @@ Also, when the PATH to `~/.roswell/bin` is resolved, they are available from the
 $ ros install <library name>
 ```
 
-For instance, try `ros install clack`:
+For instance, try `ros install factorial`:
+
+```
+$ ros install factorial
+found system factorial.
+Attempting install scripts...
+/path/to/.roswell/bin/fact
+$ ros exec fact 10       # Note that the name should match the script name (fact.ros), not the ASDF system name.
+Factorial 10 = 3628800
+```
+
+To avoid `ros exec`, add `bin/` to the PATH variable:
+
+```
+$ echo 'export PATH="$HOME/.roswell/bin:$PATH"' >> ~/.zshrc
+$ fact 10
+Factorial 10 = 3628800
+```
+
+As another instance, try `ros install clack`:
 
 ```
 $ ros install clack
@@ -96,11 +165,5 @@ found system clack.
 Attempting install scripts...
 /Users/nitro_idiot/.roswell/bin/clackup
 $ ros exec clackup                                                ### launch the web server!
-```
-
-To avoid `ros exec`, add `bin/` to the PATH variable:
-
-```
-$ echo 'export PATH="$HOME/.roswell/bin:$PATH"' >> ~/.zshrc
 $ clackup                                                         ### launch the web server!
 ```

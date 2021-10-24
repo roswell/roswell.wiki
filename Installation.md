@@ -2,6 +2,8 @@ After installation, don't miss the recommended setup. It is necessary to link Sl
 
 Note: **This may be your first experience with Lisp and you might have tried other methods/tutorials that you found on the internet (none of which worked for you). Or, you could have managed to make it work but without confidence, only later you found roswell. Our advice is that you are better off removing whatever you did previously, or you end up having two duplicate copies of lisp implementations / quicklisp / asdf, which complicates the matter.**
 
+[[FAQ]] is also helpful. New users may be interested in [[Policy on how Roswell affects or manipulates your system]].
+
 ## Dependencies
 
 + libcurl (both v3 and v4 should work) : used for downloading the lisp implementation binaries, etc.

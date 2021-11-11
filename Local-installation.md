@@ -16,3 +16,7 @@ Example:
     $ make && make install              ### in this case, no sudo is required!
     $ ~/.local/bin/ros
 
+Another issue related to local installation is the resource directory (`$HOME/.roswell`) that contains downloaded lisp binaries, quicklisp libraries and so forth. To customize this location, modify `ROSWELL_HOME` environment variable when invoking `ros`. For example,
+
+    $ mkdir tmp-roswell-home
+    $ ROSWELL_HOME=tmp-roswell-home/ ros setup

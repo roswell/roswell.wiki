@@ -67,6 +67,7 @@ Set of variables available by default:
 + email: obtained from `git config` or `$(whoami)@$(hostname)`
 + get_universal_time: obtained from [get-universal-time`](http://clhs.lisp.se/Body/f_get_un.htm)
 
+First, let's try the filename rewriting rule.
 
 ```sh
 $ ros template rewrite test "{{ name }}.txt"
@@ -78,6 +79,8 @@ sample-project.txt
 $ cat sample-project.txt
 Hello Template!!
 ```
+
+Next, we prepare a file for testing the rewriting rules applied to file contents.
 
 ```sh
 $ cat<<EOF  > test
@@ -96,13 +99,17 @@ email: {{ email }}
 universal time: {{ universal_time }}
 ```
 
-To process the variables in a file using djula, you must set the type of the template to `djula` from `copy`.
-User-defined variables can be specified as a command line option (`--sample` here).
+To process the variables in a file using djula, we must set the _template type_ of the file to `djula` from `copy` (the default).
 
 ```sh
 $ ros template type djula test
 $ ros template list
       djula test -> "{{ name }}.txt"
+```
+
+User-defined variables can be specified as a command line option (`--sample` here).
+
+```sh
 $ ros init sample some-project --sample Ikaruga
 $ ros template cat test
 Hello Ikaruga!!

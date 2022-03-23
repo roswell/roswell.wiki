@@ -8,9 +8,13 @@ See [[Policy on how Roswell affects or manipulates your system]].
 
 See [[Why C?]]
 
-### How do I customize the system-wide installation dir?
+### How do I customize the system-wide installation dir? (/usr/local/bin/ros)
 
 See [[Local installation]].
+
+### How do I customize the user installation dir? ($HOME/.roswell)
+
+Use `ROSWELL_HOME` environment variable. (Not `ROSWELL_INSTALL_DIR`)
 
 ## Roswell Usage & Customization
 ### my .sbclrc isn't loaded!!

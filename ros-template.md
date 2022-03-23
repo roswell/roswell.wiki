@@ -21,7 +21,7 @@ import          Import template
 help            Print usage and subcommands description
 ```
 
-# Creating an empty template
+# Creating a simple template
 
 ```sh
 $ ros template checkout
@@ -36,16 +36,6 @@ current default is "default"
 candidates:
 default
 sample
-$ ros init sample some-project
-; compiling file "/root/dev/roswell/lisp/util-template.lisp" (written 07 FEB 2018 11:55:59 AM):
-...
-$ ls
-$ 
-```
-
-# Editing the template
-
-```sh
 $ ros template checkout sample
 $ ros template checkout
 current default is "sample"
@@ -61,7 +51,7 @@ $ ros template cat test
 Hello Template!!
 ```
 
-# Using a template
+## Using a template
 
 ```sh
 $ mkdir sample

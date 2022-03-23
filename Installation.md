@@ -91,7 +91,7 @@ Or, if you want to do it manually, just follow the link corresponding to your en
   * `roswell_<version>_amd64.zip` for 64bit
   * `roswell_<version>_i686.zip` for 32bit
 
-## Building from Source
+## Building from the source code
 
 Instructions for a system-wide installation follows. The `./configure` script has several useful options, see `./configure --help` for details. Note this instruction is for Debian based Linux (Debian, Ubuntu, Mint, etc.).
 

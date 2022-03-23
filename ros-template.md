@@ -49,13 +49,8 @@ $ ros template list
       copy  test
 $ ros template cat test
 Hello Template!!
-```
-
-## Using a template
-
-```sh
-$ mkdir sample
-$ cd sample/
+$ mkdir example
+$ cd example/
 $ ros init sample some-project
 $ ls
 test

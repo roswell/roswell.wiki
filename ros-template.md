@@ -58,7 +58,7 @@ $ cat test
 Hello Template!!
 ```
 
-# Using Djula template variables with `ros template rewrite`
+# Using Djula template variables
 
 Set of variables available by default:
 

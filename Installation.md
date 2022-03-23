@@ -14,6 +14,11 @@ Note: **This may be your first experience with Lisp and you might have tried oth
 ## System-specific links
 
 * [[Installation (Windows)]]
+* [[Installation (Linux distributions)]]
+* [[Installation (Mac OS X)]]
+* [[Installation (FreeBSD)]]
+* [[Installation (Source)]]
+* [[Installation (Anaconda virtual env)]]
 
 ## Mac OS X
 Roswell is available in Homebrew and MacPorts. For Homebrew:

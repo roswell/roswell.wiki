@@ -11,7 +11,7 @@ Note: **This may be your first experience with Lisp and you might have tried oth
 + developmental headers of libcurl (required when building from source)
   + on Ubuntu, libcurl4-openssl-dev works but libcurl4-nss-dev may not work
 
-## Building from Source
+## Building from the source code
 
 Instructions for a system-wide installation follows. The `./configure` script has several useful options, see `./configure --help` for details. Note this instruction is for Debian based Linux (Debian, Ubuntu, Mint, etc.).
 

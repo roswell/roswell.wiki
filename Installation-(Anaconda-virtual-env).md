@@ -14,7 +14,7 @@ While we are separately working on a conda package at https://github.com/roswell
 
 + Anaconda / Miniconda available from https://docs.conda.io/en/latest/miniconda.html .
 
-## Setup under Anaconda : sample environment.yml
+## Setup under Anaconda : A sample environment.yml
 
 Anaconda stores environment setup information in a yaml file typically named `environment.yml`.
 We provide a sample `yml` file and an installation script below.

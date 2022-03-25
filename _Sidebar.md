@@ -8,6 +8,7 @@
 * [[Initial Recommended Setup]]
 * [[Roswell as a Scripting Environment]]
 * [[ros template]]
+* [[Set up guide for Anaconda virtual env]]
 
 ## Advanced Installation
 

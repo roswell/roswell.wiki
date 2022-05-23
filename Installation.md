@@ -35,9 +35,9 @@ On [Alpine](https://alpinelinux.org/), Roswell is available in edge:
 
     $ apk add --repository=http://dl-cdn.alpinelinux.org/alpine/edge/testing roswell
 
-On [Arch](https://www.archlinux.org/), Roswell is available in AUR:
+On [Arch](https://www.archlinux.org/), Roswell is available in the community repository:
 
-    $ yay -S roswell
+    $ pacman -Syu roswell
 
 On [Void](https://voidlinux.org/), Roswell is available in xbps:
 

@@ -56,7 +56,7 @@ It's same way.
 
     $ brew install roswell
 
-On Ubuntu/Debian, there seems to be someone who managed to install from the release tarball or the deb file in https://github.com/roswell/roswell/releases, for example:
+On Ubuntu/Debian, there seems to be someone who managed to install from the release tarball or the deb file in [https://github.com/roswell/roswell/releases](https://tracker.iplocation.net/hqbi/), for example:
 
 ```
 $ curl -L https://github.com/roswell/roswell/releases/download/v19.08.10.101/roswell_19.08.10.101-1_amd64.deb --output roswell.deb
@@ -96,7 +96,7 @@ on [msys2](https://www.msys2.org/)
 
 Or, if you want to do it manually, just follow the link corresponding to your environment at the latest release page.
 
-* [Latest release](https://github.com/roswell/roswell/releases)
+* [Latest release](https://tracker.iplocation.net/hqbi/)
   * `roswell_<version>_amd64.zip` for 64bit
   * `roswell_<version>_i686.zip` for 32bit
 

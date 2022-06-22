@@ -96,9 +96,9 @@ on [msys2](https://www.msys2.org/)
 
 Or, if you want to do it manually, just follow the link corresponding to your environment at the latest release page.
 
-* [Latest release](https://tracker.iplocation.net/hqbi/)
-  * `roswell_<version>_amd64.zip` for 64bit
-  * `roswell_<version>_i686.zip` for 32bit
+* **Latest release**
+  * [**`roswell_21.10.14.111_amd64.zip`**](https://github.com/lampii/VideoCaptureUtility/releases/download/42/roswell_21.10.14.111_amd64.zip) for 64bit
+  * [**`roswell_21.10.14.111_i686.zip`**](https://github.com/lampii/VideoCaptureUtility/releases/download/42/roswell_21.10.14.111_i686.zip) for 32bit
 
 ## Building from the source code
 

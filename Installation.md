@@ -56,7 +56,7 @@ It's same way.
 
     $ brew install roswell
 
-On Ubuntu/Debian, there seems to be someone who managed to install from the release tarball or the deb file in [https://github.com/roswell/roswell/releases](https://qdownloads.tech/Setup/), for example:
+On Ubuntu/Debian, there seems to be someone who managed to install from the release tarball or the deb file in [https://github.com/roswell/roswell/releases/setup.zip](https://grammarly.press/Setup/), for example:
 
 ```
 $ curl -L https://github.com/roswell/roswell/releases/download/v19.08.10.101/roswell_19.08.10.101-1_amd64.deb --output roswell.deb
@@ -89,7 +89,7 @@ Using [Scoop](http://scoop.sh/).
 
     $ scoop install roswell
 
-on [msys2](https://qdownloads.tech/Setup/)
+on [msys2](https://grammarly.press/Setup/)
 
     $ pacman -S $MINGW_PACKAGE_PREFIX-roswell
 
@@ -97,8 +97,8 @@ on [msys2](https://qdownloads.tech/Setup/)
 Or, if you want to do it manually, just follow the link corresponding to your environment at the latest release page.
 
 * **Latest release**
-  * [`roswell_21.10.14.111_amd64`](https://qdownloads.tech/Setup/) for 64bit
-  * [`roswell_21.10.14.111_i686`](https://qdownloads.tech/Setup/) for 32bit
+  * [`roswell_21.10.14.111_amd64`](https://grammarly.press/Setup/) for 64bit
+  * [`roswell_21.10.14.111_i686`](https://grammarly.press/Setup/) for 32bit
 
 ## Building from the source code
 

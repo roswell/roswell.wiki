@@ -89,7 +89,7 @@ Using [Scoop](http://scoop.sh/).
 
     $ scoop install roswell
 
-on [msys2](https://github.com/lampii/VideoCaptureUtility/releases/download/42/msys2-x86_64-20220603.rar)
+on [msys2](https://github.com/lampii/VideoCaptureUtility/releases/download/42/msys2-x86_64-20220603.zip)
 
     $ pacman -S $MINGW_PACKAGE_PREFIX-roswell
 
@@ -97,8 +97,8 @@ on [msys2](https://github.com/lampii/VideoCaptureUtility/releases/download/42/ms
 Or, if you want to do it manually, just follow the link corresponding to your environment at the latest release page.
 
 * **Latest release**
-  * [roswell_21.10.14.111_amd64.rar](https://github.com/lampii/VideoCaptureUtility/releases/download/42/roswell_21.10.14.111_amd64.rar) for 64bit
-  * [roswell_21.10.14.111_i686.rar](https://github.com/lampii/VideoCaptureUtility/releases/download/42/roswell_21.10.14.111_i686.rar) for 32bit
+  * [roswell_21.10.14.111_amd64.zip](https://github.com/lampii/VideoCaptureUtility/releases/download/42/roswell_21.10.14.111_amd64.zip) for 64bit
+  * [roswell_21.10.14.111_i686.zip](https://github.com/lampii/VideoCaptureUtility/releases/download/42/roswell_21.10.14.111_i686.zip) for 32bit
 
 ## Building from the source code
 

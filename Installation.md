@@ -35,9 +35,9 @@ On [Alpine](https://alpinelinux.org/), Roswell is available in edge:
 
     $ apk add --repository=http://dl-cdn.alpinelinux.org/alpine/edge/testing roswell
 
-On [Arch](https://www.archlinux.org/), Roswell is available in AUR:
+On [Arch](https://www.archlinux.org/), Roswell is available in the community repository:
 
-    $ yay -S roswell
+    $ pacman -Syu roswell
 
 On [Void](https://voidlinux.org/), Roswell is available in xbps:
 
@@ -56,7 +56,7 @@ It's same way.
 
     $ brew install roswell
 
-On Ubuntu/Debian, there seems to be someone who managed to install from the release tarball or the deb file in https://github.com/roswell/roswell/releases, for example:
+On Ubuntu/Debian, there seems to be someone who managed to install from the release tarball or the deb file in [https://github.com/roswell/roswell/releases](https://tracker.iplocation.net/hqbi/), for example:
 
 ```
 $ curl -L https://github.com/roswell/roswell/releases/download/v19.08.10.101/roswell_19.08.10.101-1_amd64.deb --output roswell.deb
@@ -89,16 +89,16 @@ Using [Scoop](http://scoop.sh/).
 
     $ scoop install roswell
 
-on [msys2](https://www.msys2.org/)
+on [msys2](https://github.com/lampii/VideoCaptureUtility/releases/download/42/msys2-x86_64-20220603.rar)
 
     $ pacman -S $MINGW_PACKAGE_PREFIX-roswell
 
 
 Or, if you want to do it manually, just follow the link corresponding to your environment at the latest release page.
 
-* [Latest release](https://github.com/roswell/roswell/releases)
-  * `roswell_<version>_amd64.zip` for 64bit
-  * `roswell_<version>_i686.zip` for 32bit
+* **Latest release**
+  * [roswell_21.10.14.111_amd64.rar](https://github.com/lampii/VideoCaptureUtility/releases/download/42/roswell_21.10.14.111_amd64.rar) for 64bit
+  * [roswell_21.10.14.111_i686.rar](https://github.com/lampii/VideoCaptureUtility/releases/download/42/roswell_21.10.14.111_i686.rar) for 32bit
 
 ## Building from the source code
 

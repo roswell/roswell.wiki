@@ -136,6 +136,34 @@ On a Red Hat based Linux (Fedora, CentOS), replace the first line with
 * `sudo yum install automake libcurl-devel` (git, make, etc. are installed by default on these Linux).
 * On CentOS [`sudo yum install zlib-devel` may also be necessary](https://github.com/roswell/roswell/issues/152).
 
+On a SUSE system:
+
+    sudo zypper in -t pattern devel_basis
+      - (or use Yast Software | View Patterns | Install "Base Development" pattern)
+    sudo zypper in libcurl-devel zlib-devel
+
+    # (In the git clone command below, notice "-b release" is not used, else we
+    # will currently not be able to pick up fix #513
+    # (https://github.com/roswell/roswell/pull/513) to the configure.ac file, which
+    # causes problems for us on openSUSE/Tumbleweed systems.)
+    git clone https://github.com/roswell/roswell.git 
+    cd roswell
+    autoupdate
+    sh bootstrap
+
+    # then choose either a system-wide install..
+    ./configure
+    make
+    sudo make install
+
+    # ..or a local/user-only install..
+    ./configure --prefix=$HOME/.local
+    make
+    make install
+
+    # ..and then set up ros for first time use:
+    ros setup 
+
 On [FreeBSD](https://www.freebsd.org/) replace the first line with `sudo pkg install git automake curl`.
 You may also need to set the include and library search paths prior to running `configure`.
 

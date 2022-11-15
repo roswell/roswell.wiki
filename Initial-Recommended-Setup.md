@@ -43,6 +43,9 @@ If you are running it on Windows, you may have to create an ASDF config file
   (:tree "/Users/your-name/.roswell/lisp/quicklisp/dists/quicklisp/software/")
   :INHERIT-CONFIGURATION)
 ```
+## for lem Common-Lisp editor
+
+[lem](https://github.com/lem-project/lem) editor is still in beta, but works. It is an emacs-style editor which is written completely in Common Lisp and thus has multi-threading, lexical-scoping, speed (compared to e-lisp), and Common Lisp all the way down. Installing it currently is easiest with roswell, which gives you SLIME and sbcl built-in (M-x slime). See the Installation section in the README.md on the [project home page](https://github.com/lem-project/lem).
 
 # Complete!
 

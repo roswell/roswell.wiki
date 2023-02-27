@@ -66,7 +66,7 @@ $ sudo dpkg -i roswell.deb
 If you want to get a latest debian package, you can do that with;
 
 ```
-curl -sOL `curl -s https://api.github.com/repos/roswell/roswell/releases/latest | jq -r '.assets | .[] | select(.name|test("\\\.deb$")) | .browser_download_url'`
+curl -sOL `curl -s https://api.github.com/repos/roswell/roswell/releases/latest | jq -r '.assets | .[] | select(.name|test("\\.deb$")) | .browser_download_url'`
 ```
 
 (you need [jq](https://stedolan.github.io/jq/) superior to 1.4)

@@ -10,6 +10,8 @@ Note: **This may be your first experience with Lisp and you might have tried oth
 + automake (required when building from source)
 + developmental headers of libcurl (required when building from source)
   + on Ubuntu, libcurl4-openssl-dev works but libcurl4-nss-dev may not work
++ libzstd (required when building SBCL from source via `ros install sbcl`)
+  + Debian/Ubuntu: `libzstd-dev`, Fedora/RHEL: `libzstd-devel`, macOS Homebrew: `zstd`
 
 ## Table of contents
 
